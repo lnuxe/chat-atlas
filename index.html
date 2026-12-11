@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>小猪猪 × 小面面 · 聊天量化</title>
+<title>朱微晓 × 我 · 聊天量化</title>
 <meta name="description" content="一段对话的量化画像：每日消息量、活跃时段、投入结构与会话节奏。" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='%23d9b978'/%3E%3C/svg%3E" />
 <style>
@@ -82,6 +82,23 @@
   footer{margin-top:64px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;font-family:ui-sans-serif,system-ui,sans-serif;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
   @media (max-width:640px){.wrap{padding:0 16px 72px}.hero{padding-top:30px}section{margin-top:40px}}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+<style id="extra-css">
+  .bar-cell{position:relative;min-width:96px}
+  .bar-cell .track{position:absolute;left:12px;right:12px;top:50%;height:6px;margin-top:-3px;border-radius:4px;background:rgba(217,185,120,.14);display:block}
+  .bar-cell .track i{display:block;height:100%;border-radius:4px;background:rgba(217,185,120,.52)}
+  .tbl{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+  .tbl th,.tbl td{padding:10px 12px;border-bottom:1px solid rgba(217,185,120,.12);text-align:right;vertical-align:middle}
+  .tbl th:first-child,.tbl td:first-child{text-align:left}
+  .tbl th.l,.tbl td.l{text-align:left}
+  .tbl thead th{font-size:11.5px;letter-spacing:.1em;color:var(--gold-dim);font-weight:500;font-family:ui-sans-serif,system-ui,sans-serif;border-bottom:1px solid var(--line);white-space:nowrap}
+  .tbl tbody tr:hover{background:rgba(217,185,120,.05)}
+  .tbl tfoot td{border-top:1px solid var(--line);color:var(--gold);border-bottom:none}
+  .tbl .dim{color:var(--muted);font-size:12.5px}
+  .mini{position:relative;display:block;height:5px;border-radius:3px;background:rgba(217,185,120,.13);margin-top:5px}
+  .mini i{position:absolute;inset:0 auto 0 0;border-radius:3px;background:rgba(217,185,120,.5)}
+  .pcard{margin-bottom:18px}
+  .pcard .tbl td:first-child{white-space:nowrap}
+</style>
 </style>
 </head>
 <body>
@@ -193,6 +210,85 @@
         <p class="status" id="status"></p>
       </div>
     </div>
+  </section>
+
+  
+  <section id="portrait">
+    <div class="sec-head"><h2>画像</h2><span class="hint">基于 2026-11-23 → 12-11 的导出快照；数据更新后需同步重算</span></div>
+
+    <div class="card pcard">
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>维度</th><th>小面面</th><th>小猪猪</th><th class="l">依据</th></tr></thead>
+          <tbody>
+            <tr><td>消息条数</td><td>2,144</td><td>2,208</td><td class="l dim">合计 4,352 条，差 1.5%</td></tr>
+            <tr><td>文字条数</td><td>1,376</td><td>1,768</td><td class="l dim">她多 392 条</td></tr>
+            <tr><td>平均每条字数</td><td>7.8</td><td>6.2</td><td class="l dim">我更长，她更碎</td></tr>
+            <tr><td>媒体条数</td><td>703</td><td>377</td><td class="l dim">我占 32.8%，她占 17.1%</td></tr>
+            <tr><td>会话发起</td><td>25 次</td><td>8 次</td><td class="l dim">共 33 次，我 76%</td></tr>
+            <tr><td>笑声消息</td><td>19</td><td>156</td><td class="l dim">她 8.8%，我 1.4%</td></tr>
+            <tr><td>问句</td><td>85</td><td>75</td><td class="l dim">提问密度接近</td></tr>
+            <tr><td>正向 : 负向</td><td>15 : 18</td><td>26 : 14</td><td class="l dim">她的情绪账本是正的</td></tr>
+            <tr><td>「我」: 「你」</td><td>212 : 290</td><td>466 : 177</td><td class="l dim">我指向她，她指向自己</td></tr>
+            <tr><td>「我们」</td><td>5</td><td>32</td><td class="l dim">差 6.4 倍</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">小面面：安排者。寄件、链接、作业、开黑都从这里发出，媒体占比接近她的两倍。小猪猪：气氛源。句短、笑得密，用玩笑与表情包承担情绪表达，直白情话 0 次。</p>
+    </div>
+
+    <div class="card pcard">
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>关系三角</th><th>小面面</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
+          <tbody>
+            <tr><td>亲密</td><td>14 <span class="mini"><i style="width:70%"></i></span></td><td>20 <span class="mini"><i style="width:100%"></i></span></td><td class="l dim">关心、观点、轻度表露合计 14 : 20</td></tr>
+            <tr><td>激情</td><td>5 <span class="mini"><i style="width:100%"></i></span></td><td>0 <span class="mini"><i style="width:0%"></i></span></td><td class="l dim">我只出现过 4 次「抱抱 / 贴贴」与 1 次「心动」，她 0 次</td></tr>
+            <tr><td>承诺</td><td>18 <span class="mini"><i style="width:43%"></i></span></td><td>42 <span class="mini"><i style="width:100%"></i></span></td><td class="l dim">她 32 次「我们」+ 10 次「以后」，我 12 + 1</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">形态是「高强度搭子 + 单边好感」：亲密中等、激情单边、承诺主要由她的措辞撑着。</p>
+    </div>
+
+    <div class="card pcard">
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>表露深度</th><th>小面面</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
+          <tbody>
+            <tr><td>浅层（事实）</td><td>13</td><td>28</td><td class="l dim">「我今天 / 我刚 / 我在」类</td></tr>
+            <tr><td>中层（观点）</td><td>5</td><td>10</td><td class="l dim">「我觉得 / 我想」类</td></tr>
+            <tr><td>深层（脆弱）</td><td>1</td><td>1</td><td class="l dim">「我其实 / 我害怕 / 我小时候」类，两侧各 1 次</td></tr>
+          </tbody>
+          <tfoot><tr><td>阶段判断</td><td class="l" colspan="3">停留在他人的日常里：广度铺满，深度未开</td></tr></tfoot>
+        </table>
+      </div>
+      <p class="note">4,352 条消息里，双方各只有 1 次真正的深层表露——关系在宽度上很宽，在纵深上停在表面。</p>
+    </div>
+
+    <div class="card pcard">
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>关系信号</th><th>小面面</th><th>小猪猪</th><th class="l">读法</th></tr></thead>
+          <tbody>
+            <tr><td>不安类表达</td><td>3</td><td>8</td><td class="l dim">她 6 次属「别走 / 求你」，多在夜里</td></tr>
+            <tr><td>收尾语</td><td>0</td><td>10</td><td class="l dim">「睡了 / 去忙了 / 下次吧」</td></tr>
+            <tr><td>冲突词</td><td>0</td><td>1</td><td class="l dim">无批评、无冷战</td></tr>
+            <tr><td>修复词</td><td>0</td><td>0</td><td class="l dim">还没有需要修复的事</td></tr>
+          </tbody>
+          <tfoot><tr><td>响应中位</td><td>22 秒</td><td>19 秒</td><td class="l">双方一分钟内回复率 69% / 73%</td></tr></tfoot>
+        </table>
+      </div>
+      <p class="note">「随便 / 算了 / 没事」这类词在本对话里是语气词，不作回避倾向解读。</p>
+    </div>
+
+    <div class="sec-head" style="margin-top:34px"><h2>判读</h2><span class="hint">四条，按可执行程度排序</span></div>
+    <ul class="insights">
+      <li><b>量已经够了，缺的是纵深。</b>日均 229 条不缺热度；深层表露 1:1 才是短板。下一次做一次「我其实……」级别的表露，比再发十条抖音更推进关系。</li>
+      <li><b>她的「我们」是入口。</b>32 次「我们」说明她默认你们是一个单元。把这个单元从开黑延伸到一件具体的事，是成本最低的升级路径。</li>
+      <li><b>我方的情感动词是空的。</b>「喜欢 / 想你」合计 5 次且都在玩笑里。想升级，需要一次不在玩笑里的明确表达；不升级，就要接受长期停在「最好的搭子」。</li>
+      <li><b>她的撤退是节奏，不是拒绝。</b>19 秒的中位响应和 10 次收尾语指向作息与边界；真正的风险是长期没有情感确认后，这套互动被归类为玩伴。</li>
+    </ul>
   </section>
 
   <footer><span>数据来源：本机微信导出 · 仅统计，不含聊天内容</span><span id="stamp"></span></footer>
@@ -332,7 +428,7 @@
       if (a[1] === b[1]) continue;
       var dt = b[0] - a[0];
       if (dt < 0 || dt > 7 * DAY) continue;
-      (a[1] === 1 ? latS : latO).push(dt);
+      (a[1] === 1 ? latO : latS).push(dt);
     }
     latS.sort(function (x, y) { return x - y; });
     latO.sort(function (x, y) { return x - y; });
@@ -601,7 +697,7 @@
       var tr = document.createElement('tr');
       var pct = Math.round(100 * d.n / maxN);
       tr.innerHTML = '<td>' + d.k + '</td><td>' + (d.s || '—') + '</td><td>' + (d.o || '—') + '</td><td>' + (d.n || '—') + '</td>'
-        + '<td class="bar-cell"><i style="position:absolute;left:10px;right:10px;top:50%;height:6px;transform:translateY(50%);border-radius:4px;background:rgba(217,185,120,.16);display:block"><i style="position:absolute;inset:0 auto 0 0;width:' + pct + '%;background:rgba(217,185,120,.28);border-radius:4px;display:block"></i></i></td>'
+        + '<td class="bar-cell"><span class="track"><i style="width:' + pct + '%"></i></span></td>'
         + '<td>' + fmt(d.cum) + '</td>';
       tb.appendChild(tr);
     });
