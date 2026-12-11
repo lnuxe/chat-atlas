@@ -51,3 +51,12 @@ git add data.json && git commit -m "update" && git push
 ## 说明
 
 画像区（关系三角、表露深度、语言指纹、判读）中的词表统计是离线计算后静态写入 `index.html` 的；更新 `data.json` 后上面四张图表会自动变化，画像需重算后重新提交。
+
+
+## 两个人一起维护
+
+1. 谁导出新的聊天记录，就把 `chat.jsonl` 放到仓库的 `data/` 目录（同名覆盖）
+2. 推送后 GitHub Actions 自动跑 `tools/to-data.js`，把结果写回 `data.json` 并提交
+3. 页面刷新即生效；也可以开 Issue 说明想改的文案或配色
+
+手动方式仍然可用：`node tools/to-data.js <chat.jsonl> data.json`。

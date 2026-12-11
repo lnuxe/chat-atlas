@@ -106,6 +106,39 @@
   .limits{margin:0;padding-left:18px;color:var(--muted);font-size:13px;line-height:1.85}
   .limits li{margin-bottom:5px}
   .pcard .tbl td:first-child{white-space:nowrap}
+<style>
+  .hero{position:relative}
+  .petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+  .petal{position:absolute;top:-18px;width:9px;height:9px;border-radius:64% 36% 58% 42%;background:linear-gradient(140deg,#f2cec6,#e2a7a0);opacity:.5;animation-name:petalFall;animation-timing-function:linear;animation-iteration-count:infinite}
+  @keyframes petalFall{0%{transform:translate3d(0,-24px,0) rotate(0deg)}100%{transform:translate3d(52px,470px,0) rotate(260deg)}}
+  @media (prefers-reduced-motion:reduce){.petal{display:none}}
+
+  #duo{margin-top:10px}
+  .duo-grid{display:grid;grid-template-columns:1fr 1.12fr 1fr;gap:16px;align-items:stretch}
+  .person{background:linear-gradient(180deg,rgba(23,31,54,.92),rgba(14,20,36,.74));border:1px solid var(--line);border-radius:16px;padding:20px 20px 16px;position:relative;overflow:hidden}
+  .person::after{content:"";position:absolute;inset:auto -30% -46% -30%;height:120px;background:radial-gradient(closest-side,rgba(217,185,120,.13),transparent);pointer-events:none}
+  .phead{display:flex;align-items:center;gap:9px}
+  .pdot{width:8px;height:8px;border-radius:50%;display:block}
+  .pdot.me{background:#d9b978;box-shadow:0 0 10px rgba(217,185,120,.7)}
+  .pdot.you{background:#e2a7a0;box-shadow:0 0 10px rgba(226,167,160,.65)}
+  .person h3{font-size:19px;margin:0;letter-spacing:.06em}
+  .prole{color:var(--muted);font-size:12px;margin:4px 0 14px}
+  .pstats{list-style:none;padding:0;margin:0;font-size:13px}
+  .pstats li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed rgba(217,185,120,.12)}
+  .pstats li:last-child{border-bottom:none}
+  .pstats .k{color:var(--muted)}
+  .pstats .v{font-variant-numeric:tabular-nums;color:#ece6da}
+  .together{background:radial-gradient(120% 100% at 50% 0%,rgba(217,185,120,.16),rgba(16,22,40,.92));border:1px solid rgba(217,185,120,.28);border-radius:18px;padding:16px 18px 18px;text-align:center;position:relative}
+  .tk{font-size:11px;letter-spacing:.42em;color:var(--gold-dim);margin:2px 0 2px}
+  .ring{width:168px;height:168px;display:block;margin:4px auto 0}
+  .big{font-size:40px;line-height:1.05;color:#f3ecdd;font-variant-numeric:tabular-nums}
+  .tdesc{color:var(--muted);font-size:12px;margin:2px 0 12px}
+  .mini-stats{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px;text-align:left}
+  .mini-stats li{background:rgba(217,185,120,.06);border:1px solid rgba(217,185,120,.12);border-radius:9px;padding:7px 9px}
+  .mini-stats .k{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+  .mini-stats .v{color:#ece6da;font-variant-numeric:tabular-nums}
+  @media (max-width:860px){.duo-grid{grid-template-columns:1fr}.ring{width:150px;height:150px}.big{font-size:34px}}
+</style>
 </style>
 </style>
 </style>
@@ -113,48 +146,118 @@
 <body>
 <div class="wrap">
   <header class="hero">
-    <p class="kicker">Chat Atlas · 对话量化</p>
+    <div class="petals" aria-hidden="true"></div>
+    <p class="kicker">Chat Atlas · 我们的一页</p>
     <h1 id="title"><span data-lbl="you">小猪猪</span> <span class="amp">×</span> <span data-lbl="me">小棉棉</span></h1>
     <p class="sub" id="subtitle">一段对话，落在数字里的样子。</p>
     <div class="hero-art">
-      <svg viewBox="0 0 1160 300" role="img" xmlns="http://www.w3.org/2000/svg">
-        <title>月下远山与梅枝</title>
-        <desc>深色夜空中一轮暖月，远山层叠，一枝梅斜出。</desc>
+      <svg viewBox="0 0 1160 420" role="img" xmlns="http://www.w3.org/2000/svg">
+        <title>月下远山、梅枝与两个看月亮的人</title>
         <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101a33"/><stop offset="1" stop-color="#0a0f1c"/></linearGradient>
-          <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e8c8"/><stop offset="1" stop-color="#d9b978"/></linearGradient>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121d3a"/><stop offset=".62" stop-color="#0c1428"/><stop offset="1" stop-color="#080d18"/></linearGradient>
+          <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6e8c8" stop-opacity=".34"/><stop offset=".55" stop-color="#d9b978" stop-opacity=".1"/><stop offset="1" stop-color="#d9b978" stop-opacity="0"/></radialGradient>
+          <linearGradient id="moonG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbf3dd"/><stop offset="1" stop-color="#d9b978"/></linearGradient>
+          <linearGradient id="hill1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16223f"/><stop offset="1" stop-color="#0d1526"/></linearGradient>
+          <linearGradient id="hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1830"/><stop offset="1" stop-color="#09101d"/></linearGradient>
+          <g id="bl">
+            <g fill="#eab6ae" opacity=".92">
+              <ellipse cx="0" cy="-4.6" rx="2.9" ry="4.2"/>
+              <ellipse cx="4.4" cy="-1.4" rx="2.9" ry="4.2" transform="rotate(72 4.4 -1.4)"/>
+              <ellipse cx="2.7" cy="3.8" rx="2.9" ry="4.2" transform="rotate(144 2.7 3.8)"/>
+              <ellipse cx="-2.7" cy="3.8" rx="2.9" ry="4.2" transform="rotate(216 -2.7 3.8)"/>
+              <ellipse cx="-4.4" cy="-1.4" rx="2.9" ry="4.2" transform="rotate(288 -4.4 -1.4)"/>
+            </g>
+            <circle cx="0" cy="0" r="1.5" fill="#d9b978"/>
+          </g>
         </defs>
-        <rect x="0" y="0" width="1160" height="300" fill="url(#sky)"/>
+
+        <rect width="1160" height="420" fill="url(#sky)"/>
         <g fill="#ece6da">
-          <circle cx="90" cy="52" r="1.6" opacity=".5"/><circle cx="180" cy="34" r="1.2" opacity=".35"/>
-          <circle cx="262" cy="70" r="1.5" opacity=".45"/><circle cx="352" cy="40" r="1" opacity=".3"/>
-          <circle cx="470" cy="30" r="1.4" opacity=".4"/><circle cx="560" cy="66" r="1.1" opacity=".3"/>
-          <circle cx="700" cy="38" r="1.5" opacity=".45"/><circle cx="812" cy="26" r="1.2" opacity=".3"/>
-          <circle cx="930" cy="58" r="1.5" opacity=".4"/><circle cx="1050" cy="36" r="1.2" opacity=".35"/>
-          <circle cx="1108" cy="86" r="1.4" opacity=".3"/><circle cx="628" cy="106" r="1" opacity=".25"/>
+          <circle cx="72" cy="58" r="1.5" opacity=".5"/><circle cx="148" cy="34" r="1.1" opacity=".34"/>
+          <circle cx="236" cy="76" r="1.4" opacity=".44"/><circle cx="330" cy="42" r="1" opacity=".3"/>
+          <circle cx="418" cy="26" r="1.3" opacity=".38"/><circle cx="512" cy="70" r="1.1" opacity=".3"/>
+          <circle cx="606" cy="38" r="1.5" opacity=".44"/><circle cx="700" cy="22" r="1.1" opacity=".3"/>
+          <circle cx="782" cy="66" r="1.3" opacity=".36"/><circle cx="962" cy="40" r="1.4" opacity=".4"/>
+          <circle cx="1044" cy="70" r="1.2" opacity=".32"/><circle cx="1112" cy="34" r="1.5" opacity=".42"/>
+          <circle cx="880" cy="196" r="1" opacity=".26"/><circle cx="1000" cy="150" r="1.1" opacity=".24"/>
+          <circle cx="196" cy="128" r="1" opacity=".26"/><circle cx="290" cy="150" r="1.2" opacity=".22"/>
+          <circle cx="620" cy="126" r="1" opacity=".24"/><circle cx="740" cy="112" r="1.1" opacity=".2"/>
         </g>
-        <circle cx="866" cy="112" r="62" fill="url(#moon)" opacity=".92"/>
-        <circle cx="866" cy="112" r="78" fill="none" stroke="#d9b978" stroke-opacity=".22"/>
-        <path d="M0 236 C120 196 200 214 300 200 C404 186 470 208 566 214 C660 220 720 200 812 210 C910 221 1010 206 1160 232 L1160 300 L0 300 Z" fill="#0e1730" opacity=".95"/>
-        <path d="M0 262 C140 236 240 250 340 242 C460 232 540 252 660 250 C790 248 900 234 1000 246 C1070 254 1110 250 1160 260 L1160 300 L0 300 Z" fill="#14203c"/>
-        <g stroke="#d9b978" stroke-opacity=".5" fill="none" stroke-width="1.4">
-          <path d="M96 300 C130 258 168 238 214 226"/><path d="M150 262 C172 246 196 236 224 232"/><path d="M120 284 C104 268 92 254 86 236"/>
+
+        <circle cx="882" cy="122" r="150" fill="url(#halo)"/>
+        <circle cx="882" cy="122" r="58" fill="url(#moonG)"/>
+        <circle cx="902" cy="104" r="9" fill="#e9dcbb" opacity=".5"/>
+        <circle cx="868" cy="140" r="6" fill="#e9dcbb" opacity=".38"/>
+        <circle cx="896" cy="146" r="3.6" fill="#e9dcbb" opacity=".3"/>
+
+        <path d="M0 262 C110 214 190 236 288 224 C392 212 452 246 548 250 C646 254 706 226 806 236 C910 246 1020 226 1160 254 L1160 420 L0 420 Z" fill="url(#hill1)" opacity=".95"/>
+        <path d="M0 300 C120 268 220 284 322 274 C440 262 520 292 640 288 C770 284 880 262 1000 278 C1080 288 1120 284 1160 296 L1160 420 L0 420 Z" fill="url(#hill2)"/>
+        <path d="M0 356 C160 334 280 348 400 342 C540 334 640 352 780 348 C900 344 1030 332 1160 348 L1160 420 L0 420 Z" fill="#070c16"/>
+
+        <g fill="#05080f">
+          <circle cx="452" cy="286" r="9"/>
+          <path d="M443 296 C443 292 461 292 461 296 L466 330 L438 330 Z"/>
+          <circle cx="500" cy="292" r="8"/>
+          <path d="M492 301 C492 297 508 297 508 301 L513 332 L487 332 Z"/>
         </g>
-        <g fill="#e2a7a0">
-          <circle cx="216" cy="224" r="4.6"/><circle cx="228" cy="230" r="3.4"/><circle cx="202" cy="232" r="3"/>
-          <circle cx="86" cy="232" r="3.6"/><circle cx="96" cy="222" r="2.8"/>
+        <path d="M0 366 C300 360 700 372 1160 362" stroke="#d9b978" stroke-opacity=".28" stroke-width="1"/>
+
+        <g stroke="#d9b978" stroke-opacity=".46" fill="none" stroke-width="1.6" stroke-linecap="round">
+          <path d="M-6 420 C60 372 108 344 170 320 C214 302 250 292 292 288"/>
+          <path d="M104 356 C132 330 158 316 192 308"/>
+          <path d="M60 392 C42 366 34 344 34 318"/>
+          <path d="M232 300 C258 282 288 272 322 270"/>
         </g>
-        <g fill="#ece6da" opacity=".5">
-          <ellipse cx="300" cy="150" rx="14" ry="5" transform="rotate(-18 300 150)"/>
-          <ellipse cx="336" cy="196" rx="11" ry="4" transform="rotate(12 336 196)"/>
-          <ellipse cx="250" cy="186" rx="9" ry="3.4" transform="rotate(-26 250 186)"/>
+        <g stroke="#d9b978" stroke-opacity=".3" fill="none" stroke-width="1">
+          <path d="M170 320 C186 306 202 298 220 294"/>
+        </g>
+        <use href="#bl" transform="translate(292,288) scale(1.25)"/>
+        <use href="#bl" transform="translate(214,300) scale(1.05)"/>
+        <use href="#bl" transform="translate(192,306) scale(.86)"/>
+        <use href="#bl" transform="translate(34,314) scale(1.1)"/>
+        <use href="#bl" transform="translate(46,344) scale(.8)"/>
+        <use href="#bl" transform="translate(322,268) scale(1)"/>
+        <use href="#bl" transform="translate(256,286) scale(.7)"/>
+        <use href="#bl" transform="translate(120,342) scale(.62)"/>
+
+        <g fill="#e2a7a0" opacity=".42">
+          <ellipse cx="352" cy="196" rx="7" ry="3.2" transform="rotate(-24 352 196)"/>
+          <ellipse cx="392" cy="238" rx="6" ry="2.8" transform="rotate(16 392 238)"/>
+          <ellipse cx="300" cy="252" rx="5" ry="2.4" transform="rotate(-34 300 252)"/>
+          <ellipse cx="640" cy="180" rx="6" ry="2.6" transform="rotate(22 640 180)"/>
+          <ellipse cx="560" cy="212" rx="5" ry="2.2" transform="rotate(-18 560 212)"/>
         </g>
       </svg>
     </div>
   </header>
 
-  <h2 class="sr">概览</h2>
-  <div class="stats" id="stats"></div>
+  <section id="duo">
+    <div class="duo-grid">
+      <article class="person">
+        <div class="phead"><span class="pdot me"></span><h3 data-lbl="me">小棉棉</h3></div>
+        <p class="prole">发起者 · 安排者</p>
+        <ul class="pstats" id="statsLeft"></ul>
+      </article>
+
+      <article class="together">
+        <p class="tk">我们</p>
+        <svg class="ring" viewBox="0 0 200 200" role="img" aria-label="双方消息占比">
+          <circle cx="100" cy="100" r="76" fill="none" stroke="rgba(217,185,120,.13)" stroke-width="12"/>
+          <circle id="ringMe" cx="100" cy="100" r="76" fill="none" stroke="#d9b978" stroke-width="12" stroke-linecap="round" transform="rotate(-90 100 100)" stroke-dasharray="0 999"/>
+          <circle id="ringYou" cx="100" cy="100" r="76" fill="none" stroke="#e2a7a0" stroke-width="12" stroke-linecap="round" transform="rotate(-90 100 100)" stroke-dasharray="0 999"/>
+        </svg>
+        <div class="big" id="bigTotal">—</div>
+        <p class="tdesc" id="midDesc">条消息</p>
+        <ul class="mini-stats" id="statsMid"></ul>
+      </article>
+
+      <article class="person">
+        <div class="phead"><span class="pdot you"></span><h3 data-lbl="you">小猪猪</h3></div>
+        <p class="prole">回应者 · 气氛源</p>
+        <ul class="pstats" id="statsRight"></ul>
+      </article>
+    </div>
+  </section>
 
   <section>
     <div class="sec-head"><h2>节奏</h2><span class="hint" id="rangeHint">—</span></div>
@@ -484,6 +587,7 @@
       ['中位响应', dur(m.latSMed) + ' / ' + dur(m.latOMed), '']
     ];
     var box = $('stats');
+    if (!box) return;
     while (box.firstChild) box.removeChild(box.firstChild);
     cards.forEach(function (c) {
       var d = document.createElement('div'); d.className = 'stat';
@@ -648,11 +752,72 @@
     lines.forEach(function (s) { var li = document.createElement('li'); li.innerHTML = s; ul.appendChild(li); });
   }
 
+
+  function liRows(rows) {
+    return rows.map(function (r) {
+      return '<li><span class="k">' + r[0] + '</span><span class="v">' + r[1] + '</span></li>';
+    }).join('');
+  }
+
+  function renderDuo(m) {
+    var left = [
+      ['消息', fmt(m.selfN)], ['文字', fmt(m.typeS[0])], ['图片', fmt(m.typeS[1])],
+      ['语音', fmt(m.typeS[2])], ['表情', fmt(m.typeS[4])],
+      ['发起会话', m.initSelf + ' 次'], ['中位响应', dur(m.latSMed)]
+    ];
+    var right = [
+      ['消息', fmt(m.otherN)], ['文字', fmt(m.typeO[0])], ['图片', fmt(m.typeO[1])],
+      ['语音', fmt(m.typeO[2])], ['表情', fmt(m.typeO[4])],
+      ['发起会话', m.initOther + ' 次'], ['中位响应', dur(m.latOMed)]
+    ];
+    var el = $('statsLeft'); if (el) el.innerHTML = liRows(left);
+    el = $('statsRight'); if (el) el.innerHTML = liRows(right);
+    el = $('statsMid');
+    if (el) el.innerHTML = [
+      ['跨度', m.spanDays + ' 天'], ['日均', fmt(Math.round(m.total / m.spanDays)) + ' 条'],
+      ['会话', m.sessions.length + ' 次'], ['有消息', m.activeDays + ' 天'],
+      ['峰值日', fmt(m.peak.n) + ' 条'], ['最长安静', dur(m.maxSil.gap)]
+    ].map(function (r) { return '<li><span class="k">' + r[0] + '</span><span class="v">' + r[1] + '</span></li>'; }).join('');
+    if ($('bigTotal')) $('bigTotal').textContent = fmt(m.total);
+    if ($('midDesc')) $('midDesc').textContent = '条消息 · ' + m.spanDays + ' 天 · ' + m.sessions.length + ' 次对话';
+
+    var C = 2 * Math.PI * 76;
+    var share = m.selfN / m.total;
+    var meLen = C * share * 0.985;
+    var ringMe = $('ringMe'), ringYou = $('ringYou');
+    if (ringMe) {
+      ringMe.setAttribute('stroke-dasharray', meLen.toFixed(1) + ' ' + (C - meLen).toFixed(1));
+      ringMe.setAttribute('stroke-dashoffset', '0');
+    }
+    if (ringYou) {
+      ringYou.setAttribute('stroke-dasharray', (C - meLen).toFixed(1) + ' ' + meLen.toFixed(1));
+      ringYou.setAttribute('stroke-dashoffset', (-meLen).toFixed(1));
+    }
+  }
+
+  function buildPetals() {
+    var host = document.querySelector('.petals');
+    if (!host) return;
+    for (var i = 0; i < 16; i++) {
+      var p = document.createElement('span');
+      p.className = 'petal';
+      var s = 6 + Math.random() * 7;
+      p.style.left = (Math.random() * 100).toFixed(2) + '%';
+      p.style.width = s.toFixed(1) + 'px';
+      p.style.height = (s * 0.92).toFixed(1) + 'px';
+      p.style.animationDuration = (11 + Math.random() * 11).toFixed(1) + 's';
+      p.style.animationDelay = (-Math.random() * 18).toFixed(1) + 's';
+      p.style.opacity = (0.26 + Math.random() * 0.32).toFixed(2);
+      host.appendChild(p);
+    }
+  }
+
   function render(data) {
     if (typeof echarts === 'undefined') { $('rangeHint').textContent = '图表库未加载，请检查 vendor/echarts.min.js'; return; }
     var m = compute(data);
     if (!m) { $('rangeHint').textContent = '数据为空，无法统计。'; return; }
     renderHead(m);
+    renderDuo(m);
     renderDaily(m);
     renderHeat(m);
     renderDonut('donutSelf', m.typeS, m.selfN);
@@ -694,6 +859,7 @@
     fileInput.addEventListener('change', function () { if (fileInput.files[0]) handleFile(fileInput.files[0]); });
     $('resetBtn').addEventListener('click', function (e) { e.stopPropagation(); loadDefault(); });
     drop.addEventListener('click', function (e) { if (e.target === drop) fileInput.click(); });
+    buildPetals();
     var rt;
     window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { for (var k in charts) charts[k].resize(); }, 150); });
     loadDefault();

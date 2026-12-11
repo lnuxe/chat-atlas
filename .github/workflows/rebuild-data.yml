@@ -1,0 +1,32 @@
+name: rebuild-data
+
+on:
+  push:
+    paths:
+      - 'data/chat.jsonl'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: chat.jsonl -> data.json
+        run: node tools/to-data.js data/chat.jsonl data.json
+      - name: commit
+        run: |
+          git config user.name "chat-atlas-bot"
+          git config user.email "bot@users.noreply.github.com"
+          if git diff --quiet data.json; then
+            echo "no change"
+          else
+            git add data.json
+            git commit -m "data: rebuild from data/chat.jsonl"
+            git push
+          fi
