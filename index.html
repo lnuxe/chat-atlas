@@ -114,7 +114,7 @@
 <div class="wrap">
   <header class="hero">
     <p class="kicker">Chat Atlas · 对话量化</p>
-    <h1 id="title"><span data-lbl="you">小猪猪</span> <span class="amp">×</span> <span data-lbl="me">小面面</span></h1>
+    <h1 id="title"><span data-lbl="you">小猪猪</span> <span class="amp">×</span> <span data-lbl="me">小棉棉</span></h1>
     <p class="sub" id="subtitle">一段对话，落在数字里的样子。</p>
     <div class="hero-art">
       <svg viewBox="0 0 1160 300" role="img" xmlns="http://www.w3.org/2000/svg">
@@ -159,8 +159,8 @@
   <section>
     <div class="sec-head"><h2>节奏</h2><span class="hint" id="rangeHint">—</span></div>
     <div class="card">
-      <div class="legend"><span class="self"><i></i><span data-lbl="me">小面面</span></span><span class="other"><i></i><span data-lbl="you">小猪猪</span></span></div>
-      <svg class="chart" id="dailyChart" viewBox="0 0 900 300" preserveAspectRatio="none" role="img" aria-label="每日消息量"></svg>
+      <div class="legend"><span class="self"><i></i><span data-lbl="me">小棉棉</span></span><span class="other"><i></i><span data-lbl="you">小猪猪</span></span></div>
+      <div class="chart" id="dailyChart" style="height:340px" role="img" aria-label="每日消息量"></div>
       <p class="note" id="dailyNote"></p>
     </div>
   </section>
@@ -168,7 +168,7 @@
   <section>
     <div class="sec-head"><h2>时间分布</h2><span class="hint">星期 × 小时，越亮越密</span></div>
     <div class="card">
-      <svg class="chart" id="heat" viewBox="0 0 900 250" role="img" aria-label="星期与小时的热力分布"></svg>
+      <div class="chart" id="heat" style="height:270px" role="img" aria-label="星期与小时的热力分布"></div>
       <p class="note" id="heatNote"></p>
     </div>
   </section>
@@ -176,16 +176,16 @@
   <section>
     <div class="sec-head"><h2>投入结构</h2><span class="hint">按消息类型拆分</span></div>
     <div class="grid2">
-      <div class="card"><svg class="chart" id="donutSelf" viewBox="0 0 260 240" role="img" aria-label="我的消息类型构成"></svg><p class="note" style="text-align:center;margin:0 0 8px" data-lbl="me">小面面</p></div>
-      <div class="card"><svg class="chart" id="donutOther" viewBox="0 0 260 240" role="img" aria-label="小猪猪的消息类型构成"></svg><p class="note" style="text-align:center;margin:0 0 8px" data-lbl="you">小猪猪</p></div>
+      <div class="card"><div class="chart" id="donutSelf" style="height:240px" role="img" aria-label="小棉棉的消息类型构成"></div><p class="note" style="text-align:center;margin:0 0 8px" data-lbl="me">小棉棉</p></div>
+      <div class="card"><div class="chart" id="donutOther" style="height:240px" role="img" aria-label="小猪猪的消息类型构成"></div><p class="note" style="text-align:center;margin:0 0 8px" data-lbl="you">小猪猪</p></div>
     </div>
   </section>
 
   <section>
     <div class="sec-head"><h2>响应</h2><span class="hint">隔了多久回话</span></div>
     <div class="card">
-      <div class="legend"><span class="self"><i></i><span data-lbl="lat-me">小面面回小猪猪</span></span><span class="other"><i></i><span data-lbl="lat-you">小猪猪回小面面</span></span></div>
-      <svg class="chart" id="latencyChart" viewBox="0 0 900 240" preserveAspectRatio="none" role="img" aria-label="响应时延分布"></svg>
+      <div class="legend"><span class="self"><i></i><span data-lbl="lat-me">小棉棉回小猪猪</span></span><span class="other"><i></i><span data-lbl="lat-you">小猪猪回小棉棉</span></span></div>
+      <div class="chart" id="latencyChart" style="height:300px" role="img" aria-label="响应时延分布"></div>
       <p class="note" id="latNote"></p>
     </div>
   </section>
@@ -233,7 +233,7 @@
     <div class="card pcard">
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>维度</th><th>小面面</th><th>小猪猪</th><th class="l">依据</th></tr></thead>
+          <thead><tr><th>维度</th><th>小棉棉</th><th>小猪猪</th><th class="l">依据</th></tr></thead>
           <tbody>
             <tr><td>消息条数</td><td>2,144</td><td>2,208</td><td class="l dim">合计 4,352 条，差 1.5%</td></tr>
             <tr><td>文字条数</td><td>1,376</td><td>1,768</td><td class="l dim">她多 392 条</td></tr>
@@ -249,10 +249,10 @@
       <div class="duo">
         <div class="duo-item">
           <h3>小猪猪</h3>
-          <p>设计类专业学生，聊天里在算竖向设计、总平面图、等高线标高；打瓦、刷抖音。句短、节奏快，用玩笑和自嘲承担情绪表达，几乎不说直白情话——亲近感靠「哈哈哈 + 表情包 + 主动接梗」传递。她说「我们」的次数是小面面的 6.4 倍：共同体在她的措辞里，不在告白里。</p>
+          <p>设计类专业学生，聊天里在算竖向设计、总平面图、等高线标高；打瓦、刷抖音。句短、节奏快，用玩笑和自嘲承担情绪表达，几乎不说直白情话——亲近感靠「哈哈哈 + 表情包 + 主动接梗」传递。她说「我们」的次数是小棉棉的 6.4 倍：共同体在她的措辞里，不在告白里。</p>
         </div>
         <div class="duo-item">
-          <h3>小面面</h3>
+          <h3>小棉棉</h3>
           <p>把关系当项目在推进：寄快递、发抖音、安排开黑、指导作业、转语音。媒体占比接近她的两倍，问句多，句子更长。代词偏向「你」（290 : 212），是典型的服务型、关注对方的表达。代价是功能性输出挤占情感性输出——「喜欢 / 想你」0 次，只有 5 次「抱抱 / 贴贴 / 心动」。</p>
         </div>
       </div>
@@ -262,11 +262,11 @@
     <div class="card pcard">
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>成分</th><th>小面面</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
+          <thead><tr><th>成分</th><th>小棉棉</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
           <tbody>
             <tr><td>亲密</td><td>14 · 70%<span class="mini"><i style="width:70%"></i></span></td><td>20 · 100%<span class="mini"><i style="width:100%"></i></span></td><td class="l dim">关心、观点、轻度表露合计 14 : 20；她略高，来自更多「我觉得 / 好累」</td></tr>
-            <tr><td>激情</td><td>5 · 100%<span class="mini"><i style="width:100%"></i></span></td><td>0 · 0%<span class="mini"><i style="width:0"></i></span></td><td class="l dim">小面面 4 次「抱抱 / 贴贴」+ 1 次「心动」；她 0 次</td></tr>
-            <tr><td>承诺</td><td>18 · 43%<span class="mini"><i style="width:43%"></i></span></td><td>42 · 100%<span class="mini"><i style="width:100%"></i></span></td><td class="l dim">她 32 次「我们」+ 10 次「以后」；小面面 12 次「以后」+ 1 次「一直在」</td></tr>
+            <tr><td>激情</td><td>5 · 100%<span class="mini"><i style="width:100%"></i></span></td><td>0 · 0%<span class="mini"><i style="width:0"></i></span></td><td class="l dim">小棉棉 4 次「抱抱 / 贴贴」+ 1 次「心动」；她 0 次</td></tr>
+            <tr><td>承诺</td><td>18 · 43%<span class="mini"><i style="width:43%"></i></span></td><td>42 · 100%<span class="mini"><i style="width:100%"></i></span></td><td class="l dim">她 32 次「我们」+ 10 次「以后」；小棉棉 12 次「以后」+ 1 次「一直在」</td></tr>
           </tbody>
         </table>
       </div>
@@ -277,7 +277,7 @@
     <div class="card pcard">
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>信号</th><th>小面面</th><th>小猪猪</th><th class="l">读法</th></tr></thead>
+          <thead><tr><th>信号</th><th>小棉棉</th><th>小猪猪</th><th class="l">读法</th></tr></thead>
           <tbody>
             <tr><td>不安类表达</td><td>3</td><td>8</td><td class="l dim">她 6 次属「别走 / 求你」，集中在深夜；量小但方向明确</td></tr>
             <tr><td>收尾语</td><td>0</td><td>10</td><td class="l dim">「睡了 / 去忙了 / 下次吧」——用先撤管理不确定</td></tr>
@@ -294,7 +294,7 @@
     <div class="card pcard">
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>层</th><th>小面面</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
+          <thead><tr><th>层</th><th>小棉棉</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
           <tbody>
             <tr><td>浅层（事实）</td><td>13</td><td>28</td><td class="l dim">「我今天 / 我刚 / 我在」类</td></tr>
             <tr><td>中层（观点）</td><td>5</td><td>10</td><td class="l dim">「我觉得 / 我想 / 我希望」类</td></tr>
@@ -310,13 +310,13 @@
     <div class="card pcard">
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>信号</th><th>小面面</th><th>小猪猪</th><th class="l">含义</th></tr></thead>
+          <thead><tr><th>信号</th><th>小棉棉</th><th>小猪猪</th><th class="l">含义</th></tr></thead>
           <tbody>
             <tr><td>第一人称单数「我」</td><td>212</td><td>466</td><td class="l dim">她更常谈自己</td></tr>
-            <tr><td>第二人称「你」</td><td>290</td><td>177</td><td class="l dim">小面面更常谈她</td></tr>
+            <tr><td>第二人称「你」</td><td>290</td><td>177</td><td class="l dim">小棉棉更常谈她</td></tr>
             <tr><td>第一人称复数「我们」</td><td>5</td><td>32</td><td class="l dim">她的「我们」是关系资产</td></tr>
             <tr><td>笑声标记</td><td>19</td><td>156</td><td class="l dim">她是气氛源</td></tr>
-            <tr><td>emoji</td><td>18</td><td>7</td><td class="l dim">小面面用符号，她用文字「hhh」</td></tr>
+            <tr><td>emoji</td><td>18</td><td>7</td><td class="l dim">小棉棉用符号，她用文字「hhh」</td></tr>
           </tbody>
         </table>
       </div>
@@ -335,7 +335,7 @@
       <h3 style="margin:0 0 10px;font-size:15px">方法与局限</h3>
       <ul class="limits">
         <li>按词表统计消息条数，对年轻人口语误报明显：「算了 / 没事 / 随便」在这里是语气词，不是回避倾向。</li>
-        <li>语音 295 条未转写，占小面面消息的 14%，情绪强度可能被低估。</li>
+        <li>语音 295 条未转写，占小棉棉消息的 14%，情绪强度可能被低估。</li>
         <li>只有 19 天，且处于关系早期，任何「类型」判断都只是当前窗口的快照。</li>
         <li>公开页面只含时间戳与类型；本页画像中的文字统计在本机计算后静态写入，更新数据后需重算。</li>
       </ul>
@@ -344,80 +344,58 @@
 
   <footer><span>数据来源：本机微信导出 · 仅统计，不含聊天内容</span><span id="stamp"></span></footer>
 </div>
+<script src="vendor/echarts.min.js"></script>
 <script>
 (function () {
   "use strict";
   var TYPE_NAMES = ['文字','图片','语音','视频','表情','通话','文件','链接','转账','其他','系统'];
   var COLORS = ['#d9b978','#c08a5a','#8a9ab8','#6f7fa0','#e2a7a0','#a78ec0','#7fa6a0','#c9c2b2','#b9814f','#7c8496','#5d6578'];
   var GAP = 7200, DAY = 86400;
-  var SELF_ID = 'wxid_5rotr48ckpnr22';
-  var ME = '小面面', YOU = '小猪猪';
-  var SVGNS = 'http://www.w3.org/2000/svg';
+  var ME = '小棉棉', YOU = '小猪猪';
+  var FONT = 'Songti SC, Source Han Serif SC, Georgia, serif';
+  var charts = {};
 
   function $(id) { return document.getElementById(id); }
   function fmt(n) { return new Intl.NumberFormat('zh-CN').format(n); }
   function p2(n) { return String(n).length < 2 ? '0' + n : String(n); }
-  function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
-  function mk(name, attrs) {
-    var e = document.createElementNS(SVGNS, name);
-    for (var k in attrs) { if (attrs[k] !== null && attrs[k] !== undefined) e.setAttribute(k, attrs[k]); }
-    return e;
+  function d2(t) {
+    var d = new Date((t + 28800) * 1000);
+    return { y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(), h: d.getUTCHours(), mi: d.getUTCMinutes(), w: d.getUTCDay(), key: d.toISOString().slice(0, 10) };
   }
-  function txt(node, x, y, s, opts) {
-    opts = opts || {};
-    var t = mk('text', { x: x, y: y, fill: opts.fill || '#98a1b6', 'font-size': opts.size || 11, 'text-anchor': opts.anchor || 'middle', 'font-family': opts.mono ? 'ui-monospace,Menlo,monospace' : 'inherit' });
-    t.textContent = s;
-    node.appendChild(t);
-    return t;
-  }
+  function stamp(t) { var x = d2(t); return x.m + '月' + x.d + '日 ' + p2(x.h) + ':' + p2(x.mi); }
+  function stampFull(t) { var x = d2(t); return x.y + '-' + p2(x.m) + '-' + p2(x.d) + ' ' + p2(x.h) + ':' + p2(x.mi); }
+  function shortKey(k) { var a = k.split('-'); return Number(a[1]) + '/' + Number(a[2]); }
   function dur(sec) {
     if (sec < 60) return Math.round(sec) + ' 秒';
     if (sec < 3600) return (sec / 60).toFixed(sec < 600 ? 1 : 0) + ' 分';
     if (sec < 86400) return (sec / 3600).toFixed(1) + ' 小时';
     return (sec / 86400).toFixed(1) + ' 天';
   }
-  function d2(t) {
-    var d = new Date((t + 28800) * 1000);
-    return {
-      y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate(),
-      h: d.getUTCHours(), mi: d.getUTCMinutes(), w: d.getUTCDay(),
-      key: d.toISOString().slice(0, 10)
-    };
+  function chartOf(id) {
+    if (!charts[id]) charts[id] = echarts.init(document.getElementById(id), null, { renderer: 'canvas' });
+    return charts[id];
   }
-  function stamp(t) { var x = d2(t); return x.m + '月' + x.d + '日 ' + p2(x.h) + ':' + p2(x.mi); }
-  function stampFull(t) { var x = d2(t); return x.y + '-' + p2(x.m) + '-' + p2(x.d) + ' ' + p2(x.h) + ':' + p2(x.mi); }
-  function shortKey(key) { var a = key.split('-'); return Number(a[1]) + '/' + Number(a[2]); }
 
-  /* ---------------- normalize ---------------- */
   function normalize(obj, textHint) {
     if (obj && obj.messages && obj.messages.length) {
-      var meta = obj.meta || {};
       var msgs = obj.messages.map(function (r) {
         return [Array.isArray(r) ? r[0] : r.t, Array.isArray(r) ? r[1] : r.s, Array.isArray(r) ? r[2] : r.k];
       });
-      return { meta: meta, messages: msgs, source: 'json' };
+      return { meta: obj.meta || {}, messages: msgs, source: 'json' };
     }
     if (textHint) {
-      var lines = textHint.split('\n');
-      var out = [], counter = {}, sample = null;
+      var lines = textHint.split('\n'), out = [], counter = {};
       for (var i = 0; i < lines.length; i++) {
         var line = lines[i].trim();
         if (!line || line.charAt(0) !== '{') continue;
-        var rec;
-        try { rec = JSON.parse(line); } catch (e) { continue; }
-        var t = rec.t !== undefined ? rec.t : (rec.create_time !== undefined ? rec.create_time : rec.time);
-        var u = rec.u !== undefined ? rec.u : (rec.sender !== undefined ? rec.sender : rec.who);
-        var lt = rec.lt !== undefined ? rec.lt : (rec.local_type !== undefined ? rec.local_type : rec.type);
+        var rec; try { rec = JSON.parse(line); } catch (e) { continue; }
+        var t = rec.t !== undefined ? rec.t : rec.create_time;
+        var u = rec.u !== undefined ? rec.u : rec.sender;
+        var lt = rec.lt !== undefined ? rec.lt : rec.local_type;
         if (t === undefined || u === undefined) continue;
         counter[u] = (counter[u] || 0) + 1;
-        if (!sample) sample = u;
-        var k = 9;
-        if (lt === 1 || lt === 'text') k = 0; else if (lt === 3 || lt === 'image') k = 1;
-        else if (lt === 34 || lt === 'voice') k = 2; else if (lt === 43 || lt === 'video') k = 3;
-        else if (lt === 47 || lt === 'sticker') k = 4; else if (lt === 50 || lt === 'call') k = 5;
-        else if (lt === 49 || lt === 'file' || lt === 'link') k = 6;
-        else if (lt === 10000 || lt === 10002 || lt === 'system') k = 10;
-        if (lt === undefined || lt === null) k = 9;
+        var k = rec.lt === 1 || rec.lt === 'text' ? 0 : rec.lt === 3 || rec.lt === 'image' ? 1 : rec.lt === 34 || rec.lt === 'voice' ? 2 : rec.lt === 43 || rec.lt === 'video' ? 3 : rec.lt === 47 || rec.lt === 'sticker' ? 4 : rec.lt === 50 || rec.lt === 'call' ? 5 : rec.lt === 49 || rec.lt === 'file' || rec.lt === 'link' ? 6 : 9;
+        if (rec.lt === 10000 || rec.lt === 10002 || rec.lt === 'system') k = 10;
         out.push([t, u, k]);
       }
       if (!out.length) return null;
@@ -425,52 +403,36 @@
       for (var name in counter) { if (counter[name] > maxC) { maxC = counter[name]; maxU = name; } }
       var partner = null;
       for (var n2 in counter) { if (n2 !== maxU) { partner = n2; break; } }
-      var msgs2 = out.map(function (r) { return [r[0], r[1] === maxU ? 1 : 0, r[2]]; });
-      return {
-        meta: { title: '聊天量化', partner: partner || '对方', owner: '我', note: '由 chat.jsonl 解析（自动识别本人）' },
-        messages: msgs2, source: 'jsonl'
-      };
+      return { meta: { partner: partner || YOU, owner: ME, note: '由 chat.jsonl 解析' }, messages: out.map(function (r) { return [r[0], r[1] === maxU ? 1 : 0, r[2]]; }), source: 'jsonl' };
     }
     return null;
   }
 
-  /* ---------------- compute ---------------- */
   function compute(data) {
     var raw = data.messages || [];
     var all = raw.slice().sort(function (a, b) { return a[0] - b[0]; });
     var msgs = all.filter(function (r) { return r[2] !== 10; });
     if (!msgs.length) return null;
     var first = msgs[0][0], last = msgs[msgs.length - 1][0];
-    var selfN = 0, otherN = 0;
-    var dayMap = {};
+    var selfN = 0, otherN = 0, dayMap = {}, i;
     var cursor = Math.floor(first / DAY) * DAY;
     while (cursor <= last) { dayMap[d2(cursor).key] = { s: 0, o: 0 }; cursor += DAY; }
-    var hourS = new Array(24).fill(0), hourO = new Array(24).fill(0);
-    var heat = [], i, j;
-    for (i = 0; i < 7; i++) { heat.push(new Array(24).fill(0)); }
-    var typeS = new Array(11).fill(0), typeO = new Array(11).fill(0);
+    var heat = [], typeS = new Array(11).fill(0), typeO = new Array(11).fill(0);
+    for (i = 0; i < 7; i++) heat.push(new Array(24).fill(0));
     for (i = 0; i < msgs.length; i++) {
-      var m = msgs[i], x = d2(m[0]);
-      var cell = dayMap[x.key];
-      if (m[1] === 1) { selfN++; cell.s++; hourS[x.h]++; typeS[m[2]] = (typeS[m[2]] || 0) + 1; }
-      else { otherN++; cell.o++; hourO[x.h]++; typeO[m[2]] = (typeO[m[2]] || 0) + 1; }
+      var m = msgs[i], x = d2(m[0]), cell = dayMap[x.key];
+      if (m[1] === 1) { selfN++; cell.s++; typeS[m[2]] = (typeS[m[2]] || 0) + 1; }
+      else { otherN++; cell.o++; typeO[m[2]] = (typeO[m[2]] || 0) + 1; }
       heat[x.w][x.h]++;
     }
-    var days = [];
-    var cum = 0;
-    for (var key in dayMap) {
-      var v = dayMap[key];
-      cum += v.s + v.o;
-      days.push({ k: key, s: v.s, o: v.o, n: v.s + v.o, cum: cum });
-    }
+    var days = [], cum = 0;
+    for (var key in dayMap) { var v = dayMap[key]; cum += v.s + v.o; days.push({ k: key, s: v.s, o: v.o, n: v.s + v.o, cum: cum }); }
     days.sort(function (a, b) { return a.k < b.k ? -1 : 1; });
     var sessions = [], cur = null;
     for (i = 0; i < msgs.length; i++) {
       var mm = msgs[i];
-      if (!cur || mm[0] - cur.end >= GAP) {
-        cur = { start: mm[0], end: mm[0], n: 1, init: mm[1], s: 0, o: 0 };
-        sessions.push(cur);
-      } else { cur.end = mm[0]; cur.n++; }
+      if (!cur || mm[0] - cur.end >= GAP) { cur = { start: mm[0], end: mm[0], n: 1, init: mm[1], s: 0, o: 0 }; sessions.push(cur); }
+      else { cur.end = mm[0]; cur.n++; }
       if (mm[1] === 1) cur.s++; else cur.o++;
     }
     var latS = [], latO = [];
@@ -492,264 +454,162 @@
     }
     var activeDays = days.filter(function (d) { return d.n > 0; }).length;
     var peak = days.slice().sort(function (a, b) { return b.n - a.n; })[0];
-    var hourSum = [], x2;
-    for (x2 = 0; x2 < 24; x2++) hourSum.push(hourS[x2] + hourO[x2]);
-    var peakHour = hourSum.indexOf(Math.max.apply(null, hourSum));
+    var hs = [], x2;
+    for (x2 = 0; x2 < 24; x2++) { var sh = 0, sq; for (sq = 0; sq < 7; sq++) sh += heat[sq][x2]; hs.push(sh); }
     return {
-      meta: data.meta || {}, source: data.source || 'json',
-      first: first, last: last, total: msgs.length, selfN: selfN, otherN: otherN,
-      spanDays: Math.max(1, Math.round((last - first) / DAY) + 1), activeDays: activeDays,
-      days: days, hourS: hourS, hourO: hourO, heat: heat, typeS: typeS, typeO: typeO,
-      sessions: sessions, latS: latS, latO: latO,
+      meta: data.meta || {}, source: data.source || 'json', first: first, last: last, total: msgs.length,
+      selfN: selfN, otherN: otherN, spanDays: Math.max(1, Math.round((last - first) / DAY) + 1), activeDays: activeDays,
+      days: days, heat: heat, typeS: typeS, typeO: typeO, sessions: sessions, latS: latS, latO: latO,
       latSMed: med(latS), latOMed: med(latO), latSMean: mean(latS), latOMean: mean(latO),
-      latS1: latS.filter(function (v) { return v < 60; }).length,
-      latO1: latO.filter(function (v) { return v < 60; }).length,
-      maxSil: maxSil, peak: peak, peakHour: peakHour,
+      latS1: latS.filter(function (v) { return v < 60; }).length, latO1: latO.filter(function (v) { return v < 60; }).length,
+      maxSil: maxSil, peak: peak, peakHour: hs.indexOf(Math.max.apply(null, hs)),
       initSelf: sessions.filter(function (s) { return s.init === 1; }).length,
       initOther: sessions.filter(function (s) { return s.init === 0; }).length
     };
   }
 
-  /* ---------------- render: header + stats ---------------- */
   function renderHead(m) {
     var meta = m.meta || {};
-    var owner = meta.owner || ME;
-    var partner = meta.partner || YOU;
-    ME = owner; YOU = partner;
-    var nodes = document.querySelectorAll('[data-lbl]');
-    for (var q = 0; q < nodes.length; q++) {
-      var key = nodes[q].getAttribute('data-lbl');
-      if (key === 'me') nodes[q].textContent = owner;
-      else if (key === 'you') nodes[q].textContent = partner;
-      else if (key === 'lat-me') nodes[q].textContent = owner + '回' + partner;
-      else if (key === 'lat-you') nodes[q].textContent = partner + '回' + owner;
-    }
-    $('title').innerHTML = partner + ' <span class="amp">×</span> ' + owner;
+    ME = meta.owner || ME; YOU = meta.partner || YOU;
+    $('title').innerHTML = YOU + ' <span class="amp">×</span> ' + ME;
     $('subtitle').textContent = m.spanDays + ' 天，' + fmt(m.total) + ' 条消息，' + m.sessions.length + ' 次对话。只统计时间与类型，不涉及内容。';
     $('rangeHint').textContent = stamp(m.first) + ' → ' + stamp(m.last);
     $('tableHint').textContent = m.days.length + ' 天';
-    $('stamp').textContent = meta.exportedAt ? '数据更新：' + meta.exportedAt : '';
-
-    var daily = Math.round(m.total / m.spanDays);
+    if (meta.exportedAt) $('stamp').textContent = '数据更新：' + meta.exportedAt;
+    var nodes = document.querySelectorAll('[data-lbl]');
+    for (var q = 0; q < nodes.length; q++) {
+      var key = nodes[q].getAttribute('data-lbl');
+      if (key === 'me') nodes[q].textContent = ME;
+      else if (key === 'you') nodes[q].textContent = YOU;
+      else if (key === 'lat-me') nodes[q].textContent = ME + '回' + YOU;
+      else if (key === 'lat-you') nodes[q].textContent = YOU + '回' + ME;
+    }
     var initPct = Math.round(100 * m.initSelf / m.sessions.length);
     var cards = [
-      ['消息总数', fmt(m.total), '条'],
-      ['时间跨度', m.spanDays, '天'],
-      ['日均', fmt(daily), '条'],
-      ['会话次数', m.sessions.length, '次'],
-      [ME + '发起', initPct + '%', ''],
+      ['消息总数', fmt(m.total), '条'], ['时间跨度', m.spanDays, '天'], ['日均', fmt(Math.round(m.total / m.spanDays)), '条'],
+      ['会话次数', m.sessions.length, '次'], [ME + '发起', initPct + '%', ''],
       ['中位响应', dur(m.latSMed) + ' / ' + dur(m.latOMed), '']
     ];
     var box = $('stats');
-    clear(box);
+    while (box.firstChild) box.removeChild(box.firstChild);
     cards.forEach(function (c) {
-      var d = document.createElement('div');
-      d.className = 'stat';
+      var d = document.createElement('div'); d.className = 'stat';
       var k = document.createElement('div'); k.className = 'k'; k.textContent = c[0];
       var v = document.createElement('div'); v.className = 'v'; v.textContent = c[1];
       if (c[2]) { var sm = document.createElement('small'); sm.textContent = c[2]; v.appendChild(sm); }
-      d.appendChild(k); d.appendChild(v);
-      box.appendChild(d);
+      d.appendChild(k); d.appendChild(v); box.appendChild(d);
     });
   }
 
-  /* ---------------- render: daily chart ---------------- */
+  var TOOLTIP = {
+    backgroundColor: 'rgba(15,21,38,.96)', borderColor: 'rgba(217,185,120,.32)', borderWidth: 1,
+    textStyle: { color: '#e8e1d3', fontSize: 12, fontFamily: FONT }, padding: [8, 12], extraCssText: 'border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.45)'
+  };
+
   function renderDaily(m) {
-    var svg = $('dailyChart');
-    clear(svg);
-    var W = 900, H = 320, L = 46, R = 16, T = 18, B = 40;
-    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-    var days = m.days;
-    var maxV = 1;
-    days.forEach(function (d) { if (d.s > maxV) maxV = d.s; if (d.o > maxV) maxV = d.o; });
-    maxV = Math.ceil(maxV / 20) * 20;
-    var iw = W - L - R, ih = H - T - B;
-    function X(i) { return days.length === 1 ? L + iw / 2 : L + iw * i / (days.length - 1); }
-    function Y(v) { return T + ih - ih * v / maxV; }
-
-    var steps = 4, s;
-    for (s = 0; s <= steps; s++) {
-      var v = maxV * s / steps, y = Y(v);
-      svg.appendChild(mk('line', { x1: L, y1: y, x2: W - R, y2: y, stroke: 'rgba(217,185,120,.14)', 'stroke-width': 1 }));
-      txt(svg, L - 8, y + 4, String(Math.round(v)), { anchor: 'end' });
-    }
-
-    function areaPath(vals) {
-      var d = 'M' + X(0) + ',' + Y(0);
-      for (var q = 0; q < days.length; q++) d += ' L' + X(q) + ',' + Y(vals[q]);
-      d += ' L' + X(days.length - 1) + ',' + Y(0) + ' Z';
-      return d;
-    }
-    function linePath(vals) {
-      var d = '';
-      for (var q = 0; q < days.length; q++) d += (q ? ' L' : 'M') + X(q) + ',' + Y(vals[q]);
-      return d;
-    }
-    var selfVals = days.map(function (d) { return d.s; });
-    var otherVals = days.map(function (d) { return d.o; });
-
-    var defs = mk('defs', {});
-    var g1 = mk('linearGradient', { id: 'gs', x1: '0', y1: '0', x2: '0', y2: '1' });
-    g1.appendChild(mk('stop', { offset: '0%', 'stop-color': '#d9b978', 'stop-opacity': '.42' }));
-    g1.appendChild(mk('stop', { offset: '100%', 'stop-color': '#d9b978', 'stop-opacity': '0' }));
-    var g2 = mk('linearGradient', { id: 'go', x1: '0', y1: '0', x2: '0', y2: '1' });
-    g2.appendChild(mk('stop', { offset: '0%', 'stop-color': '#e2a7a0', 'stop-opacity': '.38' }));
-    g2.appendChild(mk('stop', { offset: '100%', 'stop-color': '#e2a7a0', 'stop-opacity': '0' }));
-    defs.appendChild(g1); defs.appendChild(g2);
-    svg.appendChild(defs);
-
-    svg.appendChild(mk('path', { d: areaPath(otherVals), fill: 'url(#go)' }));
-    svg.appendChild(mk('path', { d: areaPath(selfVals), fill: 'url(#gs)' }));
-    svg.appendChild(mk('path', { d: linePath(otherVals), fill: 'none', stroke: '#e2a7a0', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
-    svg.appendChild(mk('path', { d: linePath(selfVals), fill: 'none', stroke: '#d9b978', 'stroke-width': 2, 'stroke-linejoin': 'round' }));
-
-    for (var q = 0; q < days.length; q++) {
-      var title = mk('title', {});
-      title.textContent = days[q].k + '　我 ' + days[q].s + ' 条　对方 ' + days[q].o + ' 条';
-      svg.appendChild(mk('circle', { cx: X(q), cy: Y(days[q].s), r: days.length > 40 ? 1.6 : 2.8, fill: '#d9b978' })).appendChild(title);
-      svg.appendChild(mk('circle', { cx: X(q), cy: Y(days[q].o), r: days.length > 40 ? 1.6 : 2.8, fill: '#e2a7a0' }));
-    }
-
-    var tick = Math.max(1, Math.ceil(days.length / 8));
-    for (var q2 = 0; q2 < days.length; q2 += tick) {
-      txt(svg, X(q2), H - 14, shortKey(days[q2].k), { size: 11 });
-    }
-    txt(svg, W - R, H - 14, shortKey(days[days.length - 1].k), { size: 11, anchor: 'end' });
-
+    var labels = m.days.map(function (d) { return shortKey(d.k); });
+    var selfV = m.days.map(function (d) { return d.s; });
+    var otherV = m.days.map(function (d) { return d.o; });
+    var area = function (c1, c2) {
+      return new echarts.graphic.LinearGradient(0, 0, 0, 1, [{ offset: 0, color: c1 }, { offset: 1, color: c2 }]);
+    };
+    chartOf('dailyChart').setOption({
+      backgroundColor: 'transparent',
+      animationDuration: 800,
+      textStyle: { fontFamily: FONT },
+      color: ['#d9b978', '#e2a7a0'],
+      tooltip: Object.assign({ trigger: 'axis', axisPointer: { type: 'line', lineStyle: { color: 'rgba(217,185,120,.35)' } } }, TOOLTIP),
+      legend: { data: [ME, YOU], top: 0, right: 4, itemWidth: 10, itemHeight: 10, icon: 'roundRect', textStyle: { color: '#98a1b6', fontSize: 12 } },
+      grid: { left: 46, right: 18, top: 34, bottom: 34 },
+      xAxis: { type: 'category', boundaryGap: false, data: labels, axisLine: { lineStyle: { color: 'rgba(217,185,120,.22)' } }, axisTick: { show: false }, axisLabel: { color: '#8b94a8', fontSize: 11 } },
+      yAxis: { type: 'value', splitLine: { lineStyle: { color: 'rgba(217,185,120,.08)' } }, axisLabel: { color: '#8b94a8', fontSize: 11 } },
+      series: [
+        { name: ME, type: 'line', smooth: 0.35, symbol: 'circle', symbolSize: 6, showSymbol: true, data: selfV, lineStyle: { width: 2.4, shadowColor: 'rgba(217,185,120,.45)', shadowBlur: 12 }, areaStyle: { color: area('rgba(217,185,120,.34)', 'rgba(217,185,120,0)') }, emphasis: { focus: 'series' } },
+        { name: YOU, type: 'line', smooth: 0.35, symbol: 'circle', symbolSize: 6, showSymbol: true, data: otherV, lineStyle: { width: 2.4, shadowColor: 'rgba(226,167,160,.4)', shadowBlur: 12 }, areaStyle: { color: area('rgba(226,167,160,.3)', 'rgba(226,167,160,0)') }, emphasis: { focus: 'series' } }
+      ]
+    }, true);
     $('dailyNote').textContent = '峰值 ' + m.peak.k + '：' + fmt(m.peak.n) + ' 条（' + ME + ' ' + m.peak.s + ' / ' + YOU + ' ' + m.peak.o + '）；日均 ' + Math.round(m.total / m.spanDays) + ' 条，' + m.activeDays + ' 天有消息。';
   }
 
-  /* ---------------- render: heatmap ---------------- */
   function renderHeat(m) {
-    var svg = $('heat');
-    clear(svg);
-    var W = 900, H = 250, L = 42, T = 12, R = 16;
-    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-    var names = ['日', '一', '二', '三', '四', '五', '六'];
-    var cw = (W - L - R) / 24, ch = 20, gap = 3;
-    var maxV = 1;
-    m.heat.forEach(function (row) { row.forEach(function (v) { if (v > maxV) maxV = v; }); });
-    for (var w = 0; w < 7; w++) {
-      txt(svg, L - 10, T + w * (ch + gap) + ch / 2 + 4, names[w], { anchor: 'end', size: 11 });
-      for (var h = 0; h < 24; h++) {
-        var v = m.heat[w][h];
-        var a = v === 0 ? 0.045 : 0.16 + 0.84 * (v / maxV);
-        var rect = mk('rect', {
-          x: L + h * cw, y: T + w * (ch + gap), width: cw - gap, height: ch, rx: 3,
-          fill: 'rgba(217,185,120,' + a.toFixed(3) + ')'
-        });
-        var t = mk('title', {});
-        t.textContent = '周' + names[w] + ' ' + h + ':00　' + v + ' 条';
-        rect.appendChild(t);
-        svg.appendChild(rect);
-      }
-    }
-    for (var h2 = 0; h2 < 24; h2 += 3) {
-      txt(svg, L + h2 * cw + cw / 2, H - 14, h2 + ':00', { size: 10 });
-    }
-    txt(svg, L, H - 14, '', {});
+    var names = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+    var data = [], maxV = 1, w, h;
+    for (w = 0; w < 7; w++) for (h = 0; h < 24; h++) { var v = m.heat[w][h]; if (v > maxV) maxV = v; data.push([h, w, v]); }
+    var hours = []; for (h = 0; h < 24; h++) hours.push(h + ':00');
+    chartOf('heat').setOption({
+      backgroundColor: 'transparent',
+      textStyle: { fontFamily: FONT },
+      tooltip: Object.assign({ position: 'top', formatter: function (p) { return names[p.value[1]] + ' ' + p.value[0] + ':00　<b>' + p.value[2] + '</b> 条'; } }, TOOLTIP),
+      grid: { left: 46, right: 16, top: 12, bottom: 54 },
+      xAxis: { type: 'category', data: hours, splitArea: { show: false }, axisLine: { lineStyle: { color: 'rgba(217,185,120,.2)' } }, axisTick: { show: false }, axisLabel: { color: '#8b94a8', fontSize: 10, interval: 2 } },
+      yAxis: { type: 'category', data: names, splitArea: { show: false }, axisLine: { show: false }, axisTick: { show: false }, axisLabel: { color: '#8b94a8', fontSize: 11 } },
+      visualMap: { min: 0, max: maxV, calculable: false, orient: 'horizontal', left: 'center', bottom: 4, itemWidth: 12, itemHeight: 90, textStyle: { color: '#7f8899', fontSize: 10 }, inRange: { color: ['rgba(217,185,120,.07)', 'rgba(217,185,120,.42)', 'rgba(230,205,151,.95)'] } },
+      series: [{ type: 'heatmap', data: data, itemStyle: { borderColor: 'rgba(11,16,32,.9)', borderWidth: 2, borderRadius: 3 }, emphasis: { itemStyle: { borderColor: 'rgba(255,255,255,.55)', borderWidth: 1 } } }]
+    }, true);
     var top = [];
-    for (var hh = 0; hh < 24; hh++) top.push({ h: hh, v: m.hourS[hh] + m.hourO[hh] });
+    for (h = 0; h < 24; h++) { var s = 0; for (w = 0; w < 7; w++) s += m.heat[w][h]; top.push({ h: h, v: s }); }
     top.sort(function (a, b) { return b.v - a.v; });
     $('heatNote').textContent = '最密集的三个时段：' + top.slice(0, 3).map(function (x) { return x.h + ':00（' + x.v + ' 条）'; }).join('、') + '。';
   }
 
-  /* ---------------- render: donuts ---------------- */
-  function donut(svgId, counts, total, label) {
-    var svg = $(svgId);
-    clear(svg);
-    svg.setAttribute('viewBox', '0 0 300 300');
-    var cx = 150, cy = 118, r = 78, sw = 26;
+  function renderDonut(id, counts, total) {
     var items = [];
-    for (var i = 0; i < counts.length; i++) {
-      if (i === 10) continue;
-      if (counts[i] > 0) items.push({ i: i, v: counts[i] });
-    }
-    items.sort(function (a, b) { return b.v - a.v; });
-    var top = items.slice(0, 5);
-    var restV = items.slice(5).reduce(function (a, b) { return a + b.v; }, 0);
-    if (restV > 0) top.push({ i: 9, v: restV, label: '其他' });
-    var sum = top.reduce(function (a, b) { return a + b.v; }, 0) || 1;
-    var C = 2 * Math.PI * r;
-    var acc = 0;
-    top.forEach(function (it) {
-      var frac = it.v / sum;
-      var seg = Math.max(0, frac * C - 3);
-      var c = mk('circle', {
-        cx: cx, cy: cy, r: r, fill: 'none',
-        stroke: COLORS[it.i], 'stroke-width': sw,
-        'stroke-dasharray': seg + ' ' + (C - seg),
-        'stroke-dashoffset': -(acc * C),
-        transform: 'rotate(-90 ' + cx + ' ' + cy + ')'
-      });
-      var t = mk('title', {});
-      t.textContent = (it.label || TYPE_NAMES[it.i]) + ' ' + fmt(it.v) + ' 条（' + (frac * 100).toFixed(1) + '%）';
-      c.appendChild(t);
-      svg.appendChild(c);
-      acc += frac;
-    });
-    txt(svg, cx, cy - 4, fmt(total), { fill: '#ece6da', size: 26, anchor: 'middle' });
-    txt(svg, cx, cy + 18, '条', { size: 11 });
-    var ly = 214;
-    top.forEach(function (it, idx) {
-      var col = idx % 3, row = Math.floor(idx / 3);
-      var x = 20 + col * 96, y = ly + row * 22;
-      svg.appendChild(mk('rect', { x: x, y: y - 8, width: 9, height: 9, rx: 2, fill: COLORS[it.i] }));
-      txt(svg, x + 15, y, (it.label || TYPE_NAMES[it.i]) + ' ' + Math.round(it.v / sum * 100) + '%', { anchor: 'start', size: 11 });
-    });
+    for (var i = 0; i < counts.length; i++) { if (i !== 10 && counts[i] > 0) items.push({ name: TYPE_NAMES[i], value: counts[i], itemStyle: { color: COLORS[i] } }); }
+    items.sort(function (a, b) { return b.value - a.value; });
+    chartOf(id).setOption({
+      backgroundColor: 'transparent',
+      textStyle: { fontFamily: FONT },
+      tooltip: Object.assign({ trigger: 'item', formatter: function (p) { return p.name + '　<b>' + p.value + '</b> 条（' + p.percent + '%）'; } }, TOOLTIP),
+      series: [{
+        type: 'pie', radius: ['54%', '76%'], center: ['50%', '48%'], avoidLabelOverlap: true,
+        itemStyle: { borderColor: 'rgba(11,16,32,.92)', borderWidth: 3, borderRadius: 4 },
+        label: { show: false }, labelLine: { show: false }, emphasis: { scale: true, scaleSize: 6, itemStyle: { shadowBlur: 18, shadowColor: 'rgba(0,0,0,.5)' } },
+        data: items
+      }],
+      graphic: [
+        { type: 'text', left: 'center', top: '40%', silent: true, style: { text: fmt(total), fill: '#ece6da', fontSize: 26, fontFamily: FONT, textAlign: 'center' } },
+        { type: 'text', left: 'center', top: '52%', silent: true, style: { text: '条', fill: '#7f8899', fontSize: 11, textAlign: 'center' } }
+      ]
+    }, true);
   }
 
-  /* ---------------- render: latency ---------------- */
   function renderLatency(m) {
-    var svg = $('latencyChart');
-    clear(svg);
-    var W = 900, H = 260, L = 46, R = 16, T = 20, B = 46;
-    svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
     var edges = [0, 10, 30, 60, 300, 1800, 7200, Infinity];
     var names = ['<10秒', '10–30秒', '30–60秒', '1–5分', '5–30分', '30分–2小时', '>2小时'];
     var bs = new Array(names.length).fill(0), bo = new Array(names.length).fill(0);
     m.latS.forEach(function (v) { for (var i = 0; i < names.length; i++) { if (v >= edges[i] && v < edges[i + 1]) { bs[i]++; break; } } });
     m.latO.forEach(function (v) { for (var i = 0; i < names.length; i++) { if (v >= edges[i] && v < edges[i + 1]) { bo[i]++; break; } } });
-    var maxV = Math.max.apply(null, bs.concat(bo)) || 1;
-    var iw = W - L - R, ih = H - T - B;
-    var slot = iw / names.length, bw = Math.min(28, slot / 3);
-    var steps = 4;
-    for (var s = 0; s <= steps; s++) {
-      var v = maxV * s / steps, y = T + ih - ih * s / steps;
-      svg.appendChild(mk('line', { x1: L, y1: y, x2: W - R, y2: y, stroke: 'rgba(217,185,120,.14)', 'stroke-width': 1 }));
-      txt(svg, L - 8, y + 4, String(Math.round(v)), { anchor: 'end' });
-    }
-    names.forEach(function (n, i) {
-      var cx = L + slot * i + slot / 2;
-      var hs = ih * bs[i] / maxV, ho = ih * bo[i] / maxV;
-      var r1 = mk('rect', { x: cx - bw - 2, y: T + ih - hs, width: bw, height: hs, rx: 2, fill: '#d9b978' });
-      var t1 = mk('title', {}); t1.textContent = '我回对方 ' + n + '：' + bs[i] + ' 次'; r1.appendChild(t1);
-      svg.appendChild(r1);
-      var r2 = mk('rect', { x: cx + 2, y: T + ih - ho, width: bw, height: ho, rx: 2, fill: '#e2a7a0' });
-      var t2 = mk('title', {}); t2.textContent = '对方回我 ' + n + '：' + bo[i] + ' 次'; r2.appendChild(t2);
-      svg.appendChild(r2);
-      txt(svg, cx, H - 20, n, { size: 10 });
-    });
+    chartOf('latencyChart').setOption({
+      backgroundColor: 'transparent',
+      textStyle: { fontFamily: FONT },
+      color: ['#d9b978', '#e2a7a0'],
+      tooltip: Object.assign({ trigger: 'axis', axisPointer: { type: 'shadow', shadowStyle: { color: 'rgba(217,185,120,.06)' } } }, TOOLTIP),
+      legend: { data: [ME + '回' + YOU, YOU + '回' + ME], top: 0, right: 4, itemWidth: 10, itemHeight: 10, icon: 'roundRect', textStyle: { color: '#98a1b6', fontSize: 12 } },
+      grid: { left: 46, right: 18, top: 36, bottom: 40 },
+      xAxis: { type: 'category', data: names, axisLine: { lineStyle: { color: 'rgba(217,185,120,.22)' } }, axisTick: { show: false }, axisLabel: { color: '#8b94a8', fontSize: 10, interval: 0, rotate: 0 } },
+      yAxis: { type: 'value', splitLine: { lineStyle: { color: 'rgba(217,185,120,.08)' } }, axisLabel: { color: '#8b94a8', fontSize: 11 } },
+      series: [
+        { name: ME + '回' + YOU, type: 'bar', barWidth: 13, data: bs, itemStyle: { borderRadius: [4, 4, 0, 0] } },
+        { name: YOU + '回' + ME, type: 'bar', barWidth: 13, data: bo, itemStyle: { borderRadius: [4, 4, 0, 0] } }
+      ]
+    }, true);
     var pS = m.latS.length ? Math.round(100 * m.latS1 / m.latS.length) : 0;
     var pO = m.latO.length ? Math.round(100 * m.latO1 / m.latO.length) : 0;
     $('latNote').textContent = '中位响应：' + ME + ' ' + dur(m.latSMed) + '，' + YOU + ' ' + dur(m.latOMed) + '；一分钟内回复率 ' + ME + ' ' + pS + '%，' + YOU + ' ' + pO + '%。';
   }
 
-  /* ---------------- render: tables ---------------- */
   function renderDailyTable(m) {
     var t = $('dailyTable');
-    clear(t);
+    while (t.firstChild) t.removeChild(t.firstChild);
     var thead = document.createElement('thead');
     thead.innerHTML = '<tr><th>日期</th><th>' + ME + '</th><th>' + YOU + '</th><th>合计</th><th>占比</th><th>累计</th></tr>';
     t.appendChild(thead);
-    var tb = document.createElement('tbody');
-    var maxN = m.days.reduce(function (a, b) { return Math.max(a, b.n); }, 1);
+    var tb = document.createElement('tbody'), maxN = 1;
+    m.days.forEach(function (d) { if (d.n > maxN) maxN = d.n; });
     m.days.forEach(function (d) {
-      var tr = document.createElement('tr');
-      var pct = Math.round(100 * d.n / maxN);
+      var tr = document.createElement('tr'), pct = Math.round(100 * d.n / maxN);
       tr.innerHTML = '<td>' + d.k + '</td><td>' + (d.s || '—') + '</td><td>' + (d.o || '—') + '</td><td>' + (d.n || '—') + '</td>'
-        + '<td class="bar-cell"><span class="track"><i style="width:' + pct + '%"></i></span></td>'
-        + '<td>' + fmt(d.cum) + '</td>';
+        + '<td class="bar-cell"><span class="track"><i style="width:' + pct + '%"></i></span></td><td>' + fmt(d.cum) + '</td>';
       tb.appendChild(tr);
     });
     t.appendChild(tb);
@@ -760,17 +620,14 @@
 
   function renderSessionTable(m) {
     var t = $('sessionTable');
-    clear(t);
+    while (t.firstChild) t.removeChild(t.firstChild);
     var thead = document.createElement('thead');
     thead.innerHTML = '<tr><th>开始</th><th>时长</th><th>条数</th><th>' + ME + '</th><th>' + YOU + '</th><th>谁先说</th></tr>';
     t.appendChild(thead);
     var tb = document.createElement('tbody');
-    var list = m.sessions.slice().sort(function (a, b) { return b.n - a.n; }).slice(0, 15);
-    list.forEach(function (s) {
+    m.sessions.slice().sort(function (a, b) { return b.n - a.n; }).slice(0, 15).forEach(function (s) {
       var tr = document.createElement('tr');
-      tr.innerHTML = '<td>' + stampFull(s.start) + '</td><td>' + Math.max(1, Math.round((s.end - s.start) / 60)) + ' 分</td>'
-        + '<td>' + s.n + '</td><td>' + s.s + '</td><td>' + s.o + '</td>'
-        + '<td>' + (s.init === 1 ? ME : YOU) + '</td>';
+      tr.innerHTML = '<td>' + stampFull(s.start) + '</td><td>' + Math.max(1, Math.round((s.end - s.start) / 60)) + ' 分</td><td>' + s.n + '</td><td>' + s.s + '</td><td>' + s.o + '</td><td>' + (s.init === 1 ? ME : YOU) + '</td>';
       tb.appendChild(tr);
     });
     t.appendChild(tb);
@@ -779,45 +636,34 @@
     t.appendChild(tf);
   }
 
-  /* ---------------- render: insights ---------------- */
   function renderInsights(m) {
     var ul = $('insights');
-    clear(ul);
-    var pSelf = (100 * m.selfN / m.total).toFixed(1);
-    var pOther = (100 * m.otherN / m.total).toFixed(1);
+    while (ul.firstChild) ul.removeChild(ul.firstChild);
+    var pSelf = (100 * m.selfN / m.total).toFixed(1), pOther = (100 * m.otherN / m.total).toFixed(1);
     var initPct = Math.round(100 * m.initSelf / m.sessions.length);
     var pS = m.latS.length ? Math.round(100 * m.latS1 / m.latS.length) : 0;
     var pO = m.latO.length ? Math.round(100 * m.latO1 / m.latO.length) : 0;
-    var voice = m.typeS[2] + ' : ' + m.typeO[2];
-    var img = m.typeS[1] + ' : ' + m.typeO[1];
-    var stick = m.typeS[4] + ' : ' + m.typeO[4];
     var lines = [
       '一共 <b>' + fmt(m.total) + '</b> 条消息，跨 <b>' + m.spanDays + '</b> 天、<b>' + m.sessions.length + '</b> 次对话，日均 <b>' + Math.round(m.total / m.spanDays) + '</b> 条。',
-      '<b>' + ME + '</b> 发了 ' + fmt(m.selfN) + ' 条（' + pSelf + '%），' + YOU + ' <b>' + fmt(m.otherN) + '</b> 条（' + pOther + '%）。',
+      '<b>' + ME + '</b> 发了 ' + fmt(m.selfN) + ' 条（' + pSelf + '%），<b>' + YOU + '</b> 发了 ' + fmt(m.otherN) + ' 条（' + pOther + '%）。',
       '每次对话由 <b>' + ME + '</b> 先开头 <b>' + initPct + '%</b>（' + m.initSelf + '/' + m.sessions.length + ' 次）。',
       '中位响应：' + ME + ' <b>' + dur(m.latSMed) + '</b>、' + YOU + ' <b>' + dur(m.latOMed) + '</b>；一分钟内回复率 ' + pS + '% 与 ' + pO + '%。',
-      '投入结构（' + ME + ' : ' + YOU + '）：语音 ' + voice + '，图片 ' + img + '，表情 ' + stick + '。',
+      '投入结构（' + ME + ' : ' + YOU + '）：语音 ' + m.typeS[2] + ' : ' + m.typeO[2] + '，图片 ' + m.typeS[1] + ' : ' + m.typeO[1] + '，表情 ' + m.typeS[4] + ' : ' + m.typeO[4] + '。',
       '最忙的一天是 <b>' + m.peak.k + '</b>，' + fmt(m.peak.n) + ' 条；消息最密集的时段在 <b>' + m.peakHour + ':00</b>。',
       '最长的一次安静长达 <b>' + dur(m.maxSil.gap) + '</b>（' + stamp(m.maxSil.from) + ' → ' + stamp(m.maxSil.to) + '）。'
     ];
-    lines.forEach(function (s) {
-      var li = document.createElement('li');
-      li.innerHTML = s;
-      ul.appendChild(li);
-    });
+    lines.forEach(function (s) { var li = document.createElement('li'); li.innerHTML = s; ul.appendChild(li); });
   }
 
-  /* ---------------- orchestration ---------------- */
-  var CURRENT = null;
   function render(data) {
+    if (typeof echarts === 'undefined') { $('rangeHint').textContent = '图表库未加载，请检查 vendor/echarts.min.js'; return; }
     var m = compute(data);
-    if (!m) { setStatus('数据为空，无法统计。'); return; }
-    CURRENT = data;
+    if (!m) { $('rangeHint').textContent = '数据为空，无法统计。'; return; }
     renderHead(m);
     renderDaily(m);
     renderHeat(m);
-    donut('donutSelf', m.typeS, m.selfN, '我');
-    donut('donutOther', m.typeO, m.otherN, '对方');
+    renderDonut('donutSelf', m.typeS, m.selfN);
+    renderDonut('donutOther', m.typeO, m.otherN);
     renderLatency(m);
     renderDailyTable(m);
     renderSessionTable(m);
@@ -830,39 +676,33 @@
     fetch('data.json', { cache: 'no-store' })
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (json) { render(normalize(json)); setStatus('已加载 data.json。'); })
-      .catch(function (e) { setStatus('未能读取 data.json（' + e.message + '）。可以直接把导出文件拖到左侧。'); });
+      .catch(function (e) { setStatus('未能读取 data.json（' + e.message + '）。可以把导出文件拖到上面的虚线框。'); });
   }
 
   function handleFile(file) {
     var reader = new FileReader();
     reader.onload = function () {
-      var text = String(reader.result);
-      var data = null;
+      var text = String(reader.result), data = null;
       try { data = normalize(JSON.parse(text)); } catch (e) { data = null; }
       if (!data) data = normalize(null, text);
-      if (!data) { setStatus('无法解析该文件，请使用本页 data.json 或 wxecho 的 chat.jsonl。'); return; }
+      if (!data) { setStatus('无法解析该文件，请使用 data.json 或 chat.jsonl。'); return; }
       render(data);
-      setStatus('已使用本地文件「' + file.name + '」重算，共 ' + data.messages.length + ' 条记录。刷新页面即恢复仓库数据。');
+      setStatus('已使用「' + file.name + '」重算，共 ' + data.messages.length + ' 条记录。刷新页面恢复仓库数据。');
     };
     reader.readAsText(file);
   }
 
   function boot() {
     var drop = $('drop'), fileInput = $('file');
-    ['dragenter', 'dragover'].forEach(function (ev) {
-      drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add('hot'); });
-    });
-    ['dragleave', 'drop'].forEach(function (ev) {
-      drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.remove('hot'); });
-    });
-    drop.addEventListener('drop', function (e) {
-      var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
-      if (f) handleFile(f);
-    });
+    ['dragenter', 'dragover'].forEach(function (ev) { drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add('hot'); }); });
+    ['dragleave', 'drop'].forEach(function (ev) { drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.remove('hot'); }); });
+    drop.addEventListener('drop', function (e) { var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; if (f) handleFile(f); });
     $('pickBtn').addEventListener('click', function (e) { e.stopPropagation(); fileInput.click(); });
     fileInput.addEventListener('change', function () { if (fileInput.files[0]) handleFile(fileInput.files[0]); });
     $('resetBtn').addEventListener('click', function (e) { e.stopPropagation(); loadDefault(); });
     drop.addEventListener('click', function (e) { if (e.target === drop) fileInput.click(); });
+    var rt;
+    window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { for (var k in charts) charts[k].resize(); }, 150); });
     loadDefault();
   }
 
