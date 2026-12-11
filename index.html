@@ -130,14 +130,14 @@
   .pstats .v{font-variant-numeric:tabular-nums;color:#ece6da}
   .together{background:radial-gradient(120% 100% at 50% 0%,rgba(217,185,120,.16),rgba(16,22,40,.92));border:1px solid rgba(217,185,120,.28);border-radius:18px;padding:16px 18px 18px;text-align:center;position:relative}
   .tk{font-size:11px;letter-spacing:.42em;color:var(--gold-dim);margin:2px 0 2px}
-  .ring{width:168px;height:168px;display:block;margin:4px auto 0}
+  .ring{width:100%;display:block;margin:0 auto}
   .big{font-size:40px;line-height:1.05;color:#f3ecdd;font-variant-numeric:tabular-nums}
   .tdesc{color:var(--muted);font-size:12px;margin:2px 0 12px}
   .mini-stats{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:12px;text-align:left}
   .mini-stats li{background:rgba(217,185,120,.06);border:1px solid rgba(217,185,120,.12);border-radius:9px;padding:7px 9px}
   .mini-stats .k{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
   .mini-stats .v{color:#ece6da;font-variant-numeric:tabular-nums}
-  @media (max-width:860px){.duo-grid{grid-template-columns:1fr}.ring{width:150px;height:150px}.big{font-size:34px}}
+  @media (max-width:860px){.duo-grid{grid-template-columns:1fr}.ring{height:160px}.big{font-size:34px}}
 </style>
 </style>
 </style>
@@ -241,11 +241,7 @@
 
       <article class="together">
         <p class="tk">我们</p>
-        <svg class="ring" viewBox="0 0 200 200" role="img" aria-label="双方消息占比">
-          <circle cx="100" cy="100" r="76" fill="none" stroke="rgba(217,185,120,.13)" stroke-width="12"/>
-          <circle id="ringMe" cx="100" cy="100" r="76" fill="none" stroke="#d9b978" stroke-width="12" stroke-linecap="round" transform="rotate(-90 100 100)" stroke-dasharray="0 999"/>
-          <circle id="ringYou" cx="100" cy="100" r="76" fill="none" stroke="#e2a7a0" stroke-width="12" stroke-linecap="round" transform="rotate(-90 100 100)" stroke-dasharray="0 999"/>
-        </svg>
+        <div class="ring" id="balanceRing" style="height:186px" role="img" aria-label="双方消息占比"></div>
         <div class="big" id="bigTotal">—</div>
         <p class="tdesc" id="midDesc">条消息</p>
         <ul class="mini-stats" id="statsMid"></ul>
@@ -781,18 +777,26 @@
     if ($('bigTotal')) $('bigTotal').textContent = fmt(m.total);
     if ($('midDesc')) $('midDesc').textContent = '条消息 · ' + m.spanDays + ' 天 · ' + m.sessions.length + ' 次对话';
 
-    var C = 2 * Math.PI * 76;
     var share = m.selfN / m.total;
-    var meLen = C * share * 0.985;
-    var ringMe = $('ringMe'), ringYou = $('ringYou');
-    if (ringMe) {
-      ringMe.setAttribute('stroke-dasharray', meLen.toFixed(1) + ' ' + (C - meLen).toFixed(1));
-      ringMe.setAttribute('stroke-dashoffset', '0');
-    }
-    if (ringYou) {
-      ringYou.setAttribute('stroke-dasharray', (C - meLen).toFixed(1) + ' ' + meLen.toFixed(1));
-      ringYou.setAttribute('stroke-dashoffset', (-meLen).toFixed(1));
-    }
+    chartOf('balanceRing').setOption({
+      backgroundColor: 'transparent',
+      textStyle: { fontFamily: FONT },
+      tooltip: Object.assign({ trigger: 'item', formatter: function (p) { return p.name + '　<b>' + fmt(p.value) + '</b> 条（' + p.percent + '%）'; } }, TOOLTIP),
+      series: [{
+        type: 'pie', radius: ['68%', '86%'], center: ['50%', '50%'], startAngle: 90, clockwise: true,
+        itemStyle: { borderColor: 'rgba(16,22,40,.95)', borderWidth: 3, borderRadius: 3 },
+        label: { show: false }, labelLine: { show: false },
+        emphasis: { scale: true, scaleSize: 5 },
+        data: [
+          { name: ME, value: m.selfN, itemStyle: { color: '#d9b978', shadowBlur: 14, shadowColor: 'rgba(217,185,120,.4)' } },
+          { name: YOU, value: m.otherN, itemStyle: { color: '#e2a7a0', shadowBlur: 14, shadowColor: 'rgba(226,167,160,.35)' } }
+        ]
+      }],
+      graphic: [
+        { type: 'text', left: 'center', top: '40%', silent: true, style: { text: (share * 100).toFixed(1) + '%', fill: '#f3ecdd', fontSize: 22, fontFamily: FONT, textAlign: 'center' } },
+        { type: 'text', left: 'center', top: '56%', silent: true, style: { text: ME + ' 占比', fill: '#7f8899', fontSize: 11, textAlign: 'center' } }
+      ]
+    }, true);
   }
 
   function buildPetals() {
