@@ -646,7 +646,7 @@
     var stick = m.typeS[4] + ' : ' + m.typeO[4];
     var lines = [
       '一共 <b>' + fmt(m.total) + '</b> 条消息，跨 <b>' + m.spanDays + '</b> 天、<b>' + m.sessions.length + '</b> 次对话，日均 <b>' + Math.round(m.total / m.spanDays) + '</b> 条。',
-      '<b>' + ME + '</b> 发了 ' + fmt(m.selfN) + ' 条（' + pSelf + '%），对方 <b>' + fmt(m.otherN) + '</b> 条（' + pOther + '%）。',
+      '<b>' + ME + '</b> 发了 ' + fmt(m.selfN) + ' 条（' + pSelf + '%），' + YOU + ' <b>' + fmt(m.otherN) + '</b> 条（' + pOther + '%）。',
       '每次对话由 <b>' + ME + '</b> 先开头 <b>' + initPct + '%</b>（' + m.initSelf + '/' + m.sessions.length + ' 次）。',
       '中位响应：' + ME + ' <b>' + dur(m.latSMed) + '</b>、' + YOU + ' <b>' + dur(m.latOMed) + '</b>；一分钟内回复率 ' + pS + '% 与 ' + pO + '%。',
       '投入结构（' + ME + ' : ' + YOU + '）：语音 ' + voice + '，图片 ' + img + '，表情 ' + stick + '。',
