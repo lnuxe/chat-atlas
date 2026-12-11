@@ -98,6 +98,15 @@
   .mini i{position:absolute;inset:0 auto 0 0;border-radius:3px;background:rgba(217,185,120,.5)}
   .pcard{margin-bottom:18px}
   .pcard .tbl td:first-child{white-space:nowrap}
+<style>
+  .lede{font-size:15.5px;line-height:1.78;margin:4px 0 6px;color:#e8e1d3}
+  .duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:20px}
+  .duo-item h3{font-size:15px;margin:0 0 8px;color:var(--gold);font-weight:600;letter-spacing:.04em}
+  .duo-item p{margin:0;font-size:14px;line-height:1.8;color:#ddd6c8}
+  .limits{margin:0;padding-left:18px;color:var(--muted);font-size:13px;line-height:1.85}
+  .limits li{margin-bottom:5px}
+  .pcard .tbl td:first-child{white-space:nowrap}
+</style>
 </style>
 </style>
 </head>
@@ -213,9 +222,14 @@
   </section>
 
   
-  <section id="portrait">
-    <div class="sec-head"><h2>画像</h2><span class="hint">基于 2026-11-23 → 12-11 的导出快照；数据更新后需同步重算</span></div>
+    <section id="portrait">
+    <div class="sec-head"><h2>画像</h2><span class="hint">基于 2026-11-23 → 12-11 的导出快照，共 4,352 条消息</span></div>
 
+    <div class="card pcard">
+      <p class="lede">高频、低压、几乎不涉深的十九天：日均 229 条、中位响应 22 / 19 秒，但「深层自我表露」两侧各只有 1 次——热度靠共同活动顶着，不靠情感表达。</p>
+    </div>
+
+    <div class="sec-head" style="margin-top:30px"><h2>两个人</h2><span class="hint">同频的节奏，不同的分工</span></div>
     <div class="card pcard">
       <div class="tbl-wrap">
         <table class="tbl">
@@ -224,71 +238,108 @@
             <tr><td>消息条数</td><td>2,144</td><td>2,208</td><td class="l dim">合计 4,352 条，差 1.5%</td></tr>
             <tr><td>文字条数</td><td>1,376</td><td>1,768</td><td class="l dim">她多 392 条</td></tr>
             <tr><td>平均每条字数</td><td>7.8</td><td>6.2</td><td class="l dim">我更长，她更碎</td></tr>
-            <tr><td>媒体条数</td><td>703</td><td>377</td><td class="l dim">我占 32.8%，她占 17.1%</td></tr>
-            <tr><td>会话发起</td><td>25 次</td><td>8 次</td><td class="l dim">共 33 次，我 76%</td></tr>
-            <tr><td>笑声消息</td><td>19</td><td>156</td><td class="l dim">她 8.8%，我 1.4%</td></tr>
+            <tr><td>媒体条数</td><td>703（32.8%）</td><td>377（17.1%）</td><td class="l dim">语音 295 : 91，图片 160 : 70</td></tr>
+            <tr><td>会话发起</td><td>25 次（76%）</td><td>8 次（24%）</td><td class="l dim">共 33 次会话</td></tr>
+            <tr><td>笑声消息</td><td>19（1.4%）</td><td>156（8.8%）</td><td class="l dim">她是气氛源</td></tr>
             <tr><td>问句</td><td>85</td><td>75</td><td class="l dim">提问密度接近</td></tr>
             <tr><td>正向 : 负向</td><td>15 : 18</td><td>26 : 14</td><td class="l dim">她的情绪账本是正的</td></tr>
-            <tr><td>「我」: 「你」</td><td>212 : 290</td><td>466 : 177</td><td class="l dim">我指向她，她指向自己</td></tr>
-            <tr><td>「我们」</td><td>5</td><td>32</td><td class="l dim">差 6.4 倍</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note">小面面：安排者。寄件、链接、作业、开黑都从这里发出，媒体占比接近她的两倍。小猪猪：气氛源。句短、笑得密，用玩笑与表情包承担情绪表达，直白情话 0 次。</p>
+      <div class="duo">
+        <div class="duo-item">
+          <h3>小猪猪</h3>
+          <p>设计类专业学生，聊天里在算竖向设计、总平面图、等高线标高；打瓦、刷抖音。句短、节奏快，用玩笑和自嘲承担情绪表达，几乎不说直白情话——亲近感靠「哈哈哈 + 表情包 + 主动接梗」传递。她说「我们」的次数是小面面的 6.4 倍：共同体在她的措辞里，不在告白里。</p>
+        </div>
+        <div class="duo-item">
+          <h3>小面面</h3>
+          <p>把关系当项目在推进：寄快递、发抖音、安排开黑、指导作业、转语音。媒体占比接近她的两倍，问句多，句子更长。代词偏向「你」（290 : 212），是典型的服务型、关注对方的表达。代价是功能性输出挤占情感性输出——「喜欢 / 想你」0 次，只有 5 次「抱抱 / 贴贴 / 心动」。</p>
+        </div>
+      </div>
     </div>
 
+    <div class="sec-head" style="margin-top:30px"><h2>关系三角</h2><span class="hint">按两人合计最大值归一</span></div>
     <div class="card pcard">
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>关系三角</th><th>小面面</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
+          <thead><tr><th>成分</th><th>小面面</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
           <tbody>
-            <tr><td>亲密</td><td>14 <span class="mini"><i style="width:70%"></i></span></td><td>20 <span class="mini"><i style="width:100%"></i></span></td><td class="l dim">关心、观点、轻度表露合计 14 : 20</td></tr>
-            <tr><td>激情</td><td>5 <span class="mini"><i style="width:100%"></i></span></td><td>0 <span class="mini"><i style="width:0%"></i></span></td><td class="l dim">我只出现过 4 次「抱抱 / 贴贴」与 1 次「心动」，她 0 次</td></tr>
-            <tr><td>承诺</td><td>18 <span class="mini"><i style="width:43%"></i></span></td><td>42 <span class="mini"><i style="width:100%"></i></span></td><td class="l dim">她 32 次「我们」+ 10 次「以后」，我 12 + 1</td></tr>
+            <tr><td>亲密</td><td>14 · 70%<span class="mini"><i style="width:70%"></i></span></td><td>20 · 100%<span class="mini"><i style="width:100%"></i></span></td><td class="l dim">关心、观点、轻度表露合计 14 : 20；她略高，来自更多「我觉得 / 好累」</td></tr>
+            <tr><td>激情</td><td>5 · 100%<span class="mini"><i style="width:100%"></i></span></td><td>0 · 0%<span class="mini"><i style="width:0"></i></span></td><td class="l dim">小面面 4 次「抱抱 / 贴贴」+ 1 次「心动」；她 0 次</td></tr>
+            <tr><td>承诺</td><td>18 · 43%<span class="mini"><i style="width:43%"></i></span></td><td>42 · 100%<span class="mini"><i style="width:100%"></i></span></td><td class="l dim">她 32 次「我们」+ 10 次「以后」；小面面 12 次「以后」+ 1 次「一直在」</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="note">形态是「高强度搭子 + 单边好感」：亲密中等、激情单边、承诺主要由她的措辞撑着。</p>
+      <p class="note">形态是「高强度搭子 + 单边好感」：亲密中等、激情单边、承诺主要由她的措辞撑着。不是恋爱三角。</p>
     </div>
 
+    <div class="sec-head" style="margin-top:30px"><h2>依恋信号与冲突</h2><span class="hint">看的是行为语言，不是量表</span></div>
     <div class="card pcard">
       <div class="tbl-wrap">
         <table class="tbl">
-          <thead><tr><th>表露深度</th><th>小面面</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
+          <thead><tr><th>信号</th><th>小面面</th><th>小猪猪</th><th class="l">读法</th></tr></thead>
           <tbody>
-            <tr><td>浅层（事实）</td><td>13</td><td>28</td><td class="l dim">「我今天 / 我刚 / 我在」类</td></tr>
-            <tr><td>中层（观点）</td><td>5</td><td>10</td><td class="l dim">「我觉得 / 我想」类</td></tr>
-            <tr><td>深层（脆弱）</td><td>1</td><td>1</td><td class="l dim">「我其实 / 我害怕 / 我小时候」类，两侧各 1 次</td></tr>
-          </tbody>
-          <tfoot><tr><td>阶段判断</td><td class="l" colspan="3">停留在他人的日常里：广度铺满，深度未开</td></tr></tfoot>
-        </table>
-      </div>
-      <p class="note">4,352 条消息里，双方各只有 1 次真正的深层表露——关系在宽度上很宽，在纵深上停在表面。</p>
-    </div>
-
-    <div class="card pcard">
-      <div class="tbl-wrap">
-        <table class="tbl">
-          <thead><tr><th>关系信号</th><th>小面面</th><th>小猪猪</th><th class="l">读法</th></tr></thead>
-          <tbody>
-            <tr><td>不安类表达</td><td>3</td><td>8</td><td class="l dim">她 6 次属「别走 / 求你」，多在夜里</td></tr>
-            <tr><td>收尾语</td><td>0</td><td>10</td><td class="l dim">「睡了 / 去忙了 / 下次吧」</td></tr>
-            <tr><td>冲突词</td><td>0</td><td>1</td><td class="l dim">无批评、无冷战</td></tr>
+            <tr><td>不安类表达</td><td>3</td><td>8</td><td class="l dim">她 6 次属「别走 / 求你」，集中在深夜；量小但方向明确</td></tr>
+            <tr><td>收尾语</td><td>0</td><td>10</td><td class="l dim">「睡了 / 去忙了 / 下次吧」——用先撤管理不确定</td></tr>
+            <tr><td>冲突词</td><td>0</td><td>1</td><td class="l dim">无批评、无鄙视、无防御、无冷战</td></tr>
             <tr><td>修复词</td><td>0</td><td>0</td><td class="l dim">还没有需要修复的事</td></tr>
           </tbody>
-          <tfoot><tr><td>响应中位</td><td>22 秒</td><td>19 秒</td><td class="l">双方一分钟内回复率 69% / 73%</td></tr></tfoot>
+          <tfoot><tr><td>响应中位</td><td>22 秒</td><td>19 秒</td><td class="l">一分钟内回复率 69% / 73%</td></tr></tfoot>
         </table>
       </div>
-      <p class="note">「随便 / 算了 / 没事」这类词在本对话里是语气词，不作回避倾向解读。</p>
+      <p class="note">没有冲突结构，也没有修复结构——不是关系好，是还没到需要修复的阶段。另外「随便 / 算了 / 没事」在本对话里是语气词，不作回避倾向解读。</p>
     </div>
 
-    <div class="sec-head" style="margin-top:34px"><h2>判读</h2><span class="hint">四条，按可执行程度排序</span></div>
+    <div class="sec-head" style="margin-top:30px"><h2>表露深度</h2><span class="hint">广度铺满了，纵深还没开</span></div>
+    <div class="card pcard">
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>层</th><th>小面面</th><th>小猪猪</th><th class="l">证据</th></tr></thead>
+          <tbody>
+            <tr><td>浅层（事实）</td><td>13</td><td>28</td><td class="l dim">「我今天 / 我刚 / 我在」类</td></tr>
+            <tr><td>中层（观点）</td><td>5</td><td>10</td><td class="l dim">「我觉得 / 我想 / 我希望」类</td></tr>
+            <tr><td>深层（脆弱）</td><td>1</td><td>1</td><td class="l dim">「我其实 / 我害怕 / 我小时候」类，两侧各 1 次</td></tr>
+          </tbody>
+          <tfoot><tr><td>阶段</td><td class="l" colspan="3">日常交换期尾段 → 关系强化期前段：有「我们」式共同语言，缺明确喜欢与共同未来安排</td></tr></tfoot>
+        </table>
+      </div>
+      <p class="note">4,352 条消息里双方各只有 1 次真正的深层表露。广度很宽（游戏、作业、快递、抖音、吃饭），深度停在表面。</p>
+    </div>
+
+    <div class="sec-head" style="margin-top:30px"><h2>语言指纹</h2><span class="hint">谁说「我」，谁说「你」，谁说「我们」</span></div>
+    <div class="card pcard">
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>信号</th><th>小面面</th><th>小猪猪</th><th class="l">含义</th></tr></thead>
+          <tbody>
+            <tr><td>第一人称单数「我」</td><td>212</td><td>466</td><td class="l dim">她更常谈自己</td></tr>
+            <tr><td>第二人称「你」</td><td>290</td><td>177</td><td class="l dim">小面面更常谈她</td></tr>
+            <tr><td>第一人称复数「我们」</td><td>5</td><td>32</td><td class="l dim">她的「我们」是关系资产</td></tr>
+            <tr><td>笑声标记</td><td>19</td><td>156</td><td class="l dim">她是气氛源</td></tr>
+            <tr><td>emoji</td><td>18</td><td>7</td><td class="l dim">小面面用符号，她用文字「hhh」</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="sec-head" style="margin-top:30px"><h2>判读</h2><span class="hint">五条，按可执行程度排序</span></div>
     <ul class="insights">
-      <li><b>量已经够了，缺的是纵深。</b>日均 229 条不缺热度；深层表露 1:1 才是短板。下一次做一次「我其实……」级别的表露，比再发十条抖音更推进关系。</li>
-      <li><b>她的「我们」是入口。</b>32 次「我们」说明她默认你们是一个单元。把这个单元从开黑延伸到一件具体的事，是成本最低的升级路径。</li>
-      <li><b>我方的情感动词是空的。</b>「喜欢 / 想你」合计 5 次且都在玩笑里。想升级，需要一次不在玩笑里的明确表达；不升级，就要接受长期停在「最好的搭子」。</li>
-      <li><b>她的撤退是节奏，不是拒绝。</b>19 秒的中位响应和 10 次收尾语指向作息与边界；真正的风险是长期没有情感确认后，这套互动被归类为玩伴。</li>
+      <li><b>量已经够了，缺的是纵深。</b>日均 229 条不缺热度；深层表露 1:1 才是短板。下一次不必再增加消息量，做一次「我其实……」级别的自我表露，比再发十条抖音更推进关系。</li>
+      <li><b>她的「我们」是入口。</b>32 次「我们」说明她默认你们是一个单元。把这个单元从开黑延伸到一件具体的事（一起去看展 / 一起把那个生图项目做完），是成本最低的升级路径。</li>
+      <li><b>我方的情感动词是空的。</b>「喜欢 / 想你」0 次，「抱抱 / 心动」5 次且都在玩笑里。想升级，需要一次不在玩笑里的明确表达；不升级，就要接受长期停在「最好的搭子」。</li>
+      <li><b>她的撤退是节奏，不是拒绝。</b>19 秒的中位响应、10 次「拜拜 / 睡了」指向作息与边界，不构成冷淡证据。真正的风险是长期没有情感确认后，这套互动被她归类为玩伴。</li>
+      <li><b>不要在夜里追问。</b>她的不安表达集中在深夜；深夜追问会放大「先撤」反应。重要的话放在白天她情绪正分的时候说。</li>
     </ul>
+
+    <div class="card pcard" style="margin-top:18px">
+      <h3 style="margin:0 0 10px;font-size:15px">方法与局限</h3>
+      <ul class="limits">
+        <li>按词表统计消息条数，对年轻人口语误报明显：「算了 / 没事 / 随便」在这里是语气词，不是回避倾向。</li>
+        <li>语音 295 条未转写，占小面面消息的 14%，情绪强度可能被低估。</li>
+        <li>只有 19 天，且处于关系早期，任何「类型」判断都只是当前窗口的快照。</li>
+        <li>公开页面只含时间戳与类型；本页画像中的文字统计在本机计算后静态写入，更新数据后需重算。</li>
+      </ul>
+    </div>
   </section>
 
   <footer><span>数据来源：本机微信导出 · 仅统计，不含聊天内容</span><span id="stamp"></span></footer>
