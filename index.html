@@ -88,7 +88,7 @@
 <div class="wrap">
   <header class="hero">
     <p class="kicker">Chat Atlas · 对话量化</p>
-    <h1 id="title">朱微晓 <span class="amp">×</span> 我</h1>
+    <h1 id="title"><span data-lbl="you">小猪猪</span> <span class="amp">×</span> <span data-lbl="me">小面面</span></h1>
     <p class="sub" id="subtitle">一段对话，落在数字里的样子。</p>
     <div class="hero-art">
       <svg viewBox="0 0 1160 300" role="img" xmlns="http://www.w3.org/2000/svg">
@@ -133,7 +133,7 @@
   <section>
     <div class="sec-head"><h2>节奏</h2><span class="hint" id="rangeHint">—</span></div>
     <div class="card">
-      <div class="legend"><span class="self"><i></i>我</span><span class="other"><i></i>朱微晓</span></div>
+      <div class="legend"><span class="self"><i></i><span data-lbl="me">小面面</span></span><span class="other"><i></i><span data-lbl="you">小猪猪</span></span></div>
       <svg class="chart" id="dailyChart" viewBox="0 0 900 300" preserveAspectRatio="none" role="img" aria-label="每日消息量"></svg>
       <p class="note" id="dailyNote"></p>
     </div>
@@ -150,15 +150,15 @@
   <section>
     <div class="sec-head"><h2>投入结构</h2><span class="hint">按消息类型拆分</span></div>
     <div class="grid2">
-      <div class="card"><svg class="chart" id="donutSelf" viewBox="0 0 260 240" role="img" aria-label="我的消息类型构成"></svg><p class="note" style="text-align:center;margin:0 0 8px">我</p></div>
-      <div class="card"><svg class="chart" id="donutOther" viewBox="0 0 260 240" role="img" aria-label="对方的消息类型构成"></svg><p class="note" style="text-align:center;margin:0 0 8px">朱微晓</p></div>
+      <div class="card"><svg class="chart" id="donutSelf" viewBox="0 0 260 240" role="img" aria-label="我的消息类型构成"></svg><p class="note" style="text-align:center;margin:0 0 8px" data-lbl="me">小面面</p></div>
+      <div class="card"><svg class="chart" id="donutOther" viewBox="0 0 260 240" role="img" aria-label="小猪猪的消息类型构成"></svg><p class="note" style="text-align:center;margin:0 0 8px" data-lbl="you">小猪猪</p></div>
     </div>
   </section>
 
   <section>
     <div class="sec-head"><h2>响应</h2><span class="hint">隔了多久回话</span></div>
     <div class="card">
-      <div class="legend"><span class="self"><i></i>我回对方</span><span class="other"><i></i>对方回我</span></div>
+      <div class="legend"><span class="self"><i></i><span data-lbl="lat-me">小面面回小猪猪</span></span><span class="other"><i></i><span data-lbl="lat-you">小猪猪回小面面</span></span></div>
       <svg class="chart" id="latencyChart" viewBox="0 0 900 240" preserveAspectRatio="none" role="img" aria-label="响应时延分布"></svg>
       <p class="note" id="latNote"></p>
     </div>
@@ -204,6 +204,7 @@
   var COLORS = ['#d9b978','#c08a5a','#8a9ab8','#6f7fa0','#e2a7a0','#a78ec0','#7fa6a0','#c9c2b2','#b9814f','#7c8496','#5d6578'];
   var GAP = 7200, DAY = 86400;
   var SELF_ID = 'wxid_5rotr48ckpnr22';
+  var ME = '小面面', YOU = '小猪猪';
   var SVGNS = 'http://www.w3.org/2000/svg';
 
   function $(id) { return document.getElementById(id); }
@@ -365,8 +366,17 @@
   /* ---------------- render: header + stats ---------------- */
   function renderHead(m) {
     var meta = m.meta || {};
-    var owner = meta.owner || '我';
-    var partner = meta.partner || '对方';
+    var owner = meta.owner || ME;
+    var partner = meta.partner || YOU;
+    ME = owner; YOU = partner;
+    var nodes = document.querySelectorAll('[data-lbl]');
+    for (var q = 0; q < nodes.length; q++) {
+      var key = nodes[q].getAttribute('data-lbl');
+      if (key === 'me') nodes[q].textContent = owner;
+      else if (key === 'you') nodes[q].textContent = partner;
+      else if (key === 'lat-me') nodes[q].textContent = owner + '回' + partner;
+      else if (key === 'lat-you') nodes[q].textContent = partner + '回' + owner;
+    }
     $('title').innerHTML = partner + ' <span class="amp">×</span> ' + owner;
     $('subtitle').textContent = m.spanDays + ' 天，' + fmt(m.total) + ' 条消息，' + m.sessions.length + ' 次对话。只统计时间与类型，不涉及内容。';
     $('rangeHint').textContent = stamp(m.first) + ' → ' + stamp(m.last);
@@ -380,7 +390,7 @@
       ['时间跨度', m.spanDays, '天'],
       ['日均', fmt(daily), '条'],
       ['会话次数', m.sessions.length, '次'],
-      ['我发起', initPct + '%', ''],
+      [ME + '发起', initPct + '%', ''],
       ['中位响应', dur(m.latSMed) + ' / ' + dur(m.latOMed), '']
     ];
     var box = $('stats');
@@ -459,7 +469,7 @@
     }
     txt(svg, W - R, H - 14, shortKey(days[days.length - 1].k), { size: 11, anchor: 'end' });
 
-    $('dailyNote').textContent = '峰值 ' + m.peak.k + '：' + fmt(m.peak.n) + ' 条（我 ' + m.peak.s + ' / 对方 ' + m.peak.o + '）；日均 ' + Math.round(m.total / m.spanDays) + ' 条，' + m.activeDays + ' 天有消息。';
+    $('dailyNote').textContent = '峰值 ' + m.peak.k + '：' + fmt(m.peak.n) + ' 条（' + ME + ' ' + m.peak.s + ' / ' + YOU + ' ' + m.peak.o + '）；日均 ' + Math.round(m.total / m.spanDays) + ' 条，' + m.activeDays + ' 天有消息。';
   }
 
   /* ---------------- render: heatmap ---------------- */
@@ -575,7 +585,7 @@
     });
     var pS = m.latS.length ? Math.round(100 * m.latS1 / m.latS.length) : 0;
     var pO = m.latO.length ? Math.round(100 * m.latO1 / m.latO.length) : 0;
-    $('latNote').textContent = '中位响应：我 ' + dur(m.latSMed) + '，对方 ' + dur(m.latOMed) + '；一分钟内回复率 我 ' + pS + '%，对方 ' + pO + '%。';
+    $('latNote').textContent = '中位响应：' + ME + ' ' + dur(m.latSMed) + '，' + YOU + ' ' + dur(m.latOMed) + '；一分钟内回复率 ' + ME + ' ' + pS + '%，' + YOU + ' ' + pO + '%。';
   }
 
   /* ---------------- render: tables ---------------- */
@@ -583,7 +593,7 @@
     var t = $('dailyTable');
     clear(t);
     var thead = document.createElement('thead');
-    thead.innerHTML = '<tr><th>日期</th><th>我</th><th>对方</th><th>合计</th><th>占比</th><th>累计</th></tr>';
+    thead.innerHTML = '<tr><th>日期</th><th>' + ME + '</th><th>' + YOU + '</th><th>合计</th><th>占比</th><th>累计</th></tr>';
     t.appendChild(thead);
     var tb = document.createElement('tbody');
     var maxN = m.days.reduce(function (a, b) { return Math.max(a, b.n); }, 1);
@@ -605,7 +615,7 @@
     var t = $('sessionTable');
     clear(t);
     var thead = document.createElement('thead');
-    thead.innerHTML = '<tr><th>开始</th><th>时长</th><th>条数</th><th>我</th><th>对方</th><th>谁先说</th></tr>';
+    thead.innerHTML = '<tr><th>开始</th><th>时长</th><th>条数</th><th>' + ME + '</th><th>' + YOU + '</th><th>谁先说</th></tr>';
     t.appendChild(thead);
     var tb = document.createElement('tbody');
     var list = m.sessions.slice().sort(function (a, b) { return b.n - a.n; }).slice(0, 15);
@@ -613,12 +623,12 @@
       var tr = document.createElement('tr');
       tr.innerHTML = '<td>' + stampFull(s.start) + '</td><td>' + Math.max(1, Math.round((s.end - s.start) / 60)) + ' 分</td>'
         + '<td>' + s.n + '</td><td>' + s.s + '</td><td>' + s.o + '</td>'
-        + '<td>' + (s.init === 1 ? '我' : '对方') + '</td>';
+        + '<td>' + (s.init === 1 ? ME : YOU) + '</td>';
       tb.appendChild(tr);
     });
     t.appendChild(tb);
     var tf = document.createElement('tfoot');
-    tf.innerHTML = '<tr><td>共 ' + m.sessions.length + ' 次</td><td>我发起 ' + m.initSelf + ' 次</td><td>对方发起 ' + m.initOther + ' 次</td><td colspan="3">平均 ' + Math.round(m.total / m.sessions.length) + ' 条 / 次</td></tr>';
+    tf.innerHTML = '<tr><td>共 ' + m.sessions.length + ' 次</td><td>' + ME + '发起 ' + m.initSelf + ' 次</td><td>' + YOU + '发起 ' + m.initOther + ' 次</td><td colspan="3">平均 ' + Math.round(m.total / m.sessions.length) + ' 条 / 次</td></tr>';
     t.appendChild(tf);
   }
 
@@ -636,10 +646,10 @@
     var stick = m.typeS[4] + ' : ' + m.typeO[4];
     var lines = [
       '一共 <b>' + fmt(m.total) + '</b> 条消息，跨 <b>' + m.spanDays + '</b> 天、<b>' + m.sessions.length + '</b> 次对话，日均 <b>' + Math.round(m.total / m.spanDays) + '</b> 条。',
-      '我发了 <b>' + fmt(m.selfN) + '</b> 条（' + pSelf + '%），对方 <b>' + fmt(m.otherN) + '</b> 条（' + pOther + '%）。',
-      '每次对话由我先开头 <b>' + initPct + '%</b>（' + m.initSelf + '/' + m.sessions.length + ' 次）。',
-      '中位响应：我 <b>' + dur(m.latSMed) + '</b>、对方 <b>' + dur(m.latOMed) + '</b>；一分钟内回复率 ' + pS + '% 与 ' + pO + '%。',
-      '投入结构（我 : 对方）：语音 ' + voice + '，图片 ' + img + '，表情 ' + stick + '。',
+      '<b>' + ME + '</b> 发了 ' + fmt(m.selfN) + ' 条（' + pSelf + '%），对方 <b>' + fmt(m.otherN) + '</b> 条（' + pOther + '%）。',
+      '每次对话由 <b>' + ME + '</b> 先开头 <b>' + initPct + '%</b>（' + m.initSelf + '/' + m.sessions.length + ' 次）。',
+      '中位响应：' + ME + ' <b>' + dur(m.latSMed) + '</b>、' + YOU + ' <b>' + dur(m.latOMed) + '</b>；一分钟内回复率 ' + pS + '% 与 ' + pO + '%。',
+      '投入结构（' + ME + ' : ' + YOU + '）：语音 ' + voice + '，图片 ' + img + '，表情 ' + stick + '。',
       '最忙的一天是 <b>' + m.peak.k + '</b>，' + fmt(m.peak.n) + ' 条；消息最密集的时段在 <b>' + m.peakHour + ':00</b>。',
       '最长的一次安静长达 <b>' + dur(m.maxSil.gap) + '</b>（' + stamp(m.maxSil.from) + ' → ' + stamp(m.maxSil.to) + '）。'
     ];
